@@ -1,0 +1,1162 @@
+[
+ {
+  "task_id": "E01",
+  "rep": 0,
+  "n_calls": 5,
+  "n_discovery": 2,
+  "n_exec": 3,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 6,
+  "prompt_tokens": 39642,
+  "elapsed_s": 84.9
+ },
+ {
+  "task_id": "E01",
+  "rep": 1,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 0,
+  "prompt_tokens": 0,
+  "elapsed_s": 125.2
+ },
+ {
+  "task_id": "E01",
+  "rep": 2,
+  "n_calls": 4,
+  "n_discovery": 2,
+  "n_exec": 2,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 5,
+  "prompt_tokens": 33020,
+  "elapsed_s": 47.1
+ },
+ {
+  "task_id": "E02",
+  "rep": 0,
+  "n_calls": 3,
+  "n_discovery": 2,
+  "n_exec": 1,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 1,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 4,
+  "prompt_tokens": 23895,
+  "elapsed_s": 63.1
+ },
+ {
+  "task_id": "E02",
+  "rep": 1,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 0,
+  "prompt_tokens": 0,
+  "elapsed_s": 112.5
+ },
+ {
+  "task_id": "E02",
+  "rep": 2,
+  "n_calls": 4,
+  "n_discovery": 2,
+  "n_exec": 2,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 1,
+  "exec_err": {
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 5,
+  "prompt_tokens": 30217,
+  "elapsed_s": 45.6
+ },
+ {
+  "task_id": "E06",
+  "rep": 0,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "no_execution",
+  "turns": 1,
+  "prompt_tokens": 4217,
+  "elapsed_s": 26.6
+ },
+ {
+  "task_id": "E06",
+  "rep": 1,
+  "n_calls": 17,
+  "n_discovery": 4,
+  "n_exec": 13,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/elastic_tensor/search",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/elastic_tensor/search",
+   "explore:/jarvis_dft/query",
+   "explore:/elastic_tensor/search",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 9,
+  "exec_err": {
+   "4xx": 4
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 14,
+  "prompt_tokens": 240322,
+  "elapsed_s": 315.8
+ },
+ {
+  "task_id": "E06",
+  "rep": 2,
+  "n_calls": 12,
+  "n_discovery": 3,
+  "n_exec": 9,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "elastic_tensor/search:",
+   "jarvis_dft/query:",
+   "explore:/jarvis_dft/query",
+   "explore:/elastic_tensor/search",
+   "explore:/jarvis_dft/query",
+   "explore:/elastic_tensor/search",
+   "explore:/elastic_tensor/search",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 7,
+  "exec_err": {
+   "other": 2
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 8,
+  "prompt_tokens": 95616,
+  "elapsed_s": 88.3
+ },
+ {
+  "task_id": "E14",
+  "rep": 0,
+  "n_calls": 5,
+  "n_discovery": 2,
+  "n_exec": 3,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 3,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 6,
+  "prompt_tokens": 35578,
+  "elapsed_s": 75.8
+ },
+ {
+  "task_id": "E14",
+  "rep": 1,
+  "n_calls": 8,
+  "n_discovery": 2,
+  "n_exec": 6,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 4,
+  "exec_err": {
+   "4xx": 2
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 8,
+  "prompt_tokens": 68530,
+  "elapsed_s": 134.5
+ },
+ {
+  "task_id": "E14",
+  "rep": 2,
+  "n_calls": 7,
+  "n_discovery": 2,
+  "n_exec": 5,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 5,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 8,
+  "prompt_tokens": 52313,
+  "elapsed_s": 44.7
+ },
+ {
+  "task_id": "P01",
+  "rep": 0,
+  "n_calls": 20,
+  "n_discovery": 11,
+  "n_exec": 9,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "predict:/alignn/query",
+   "build:/structure_visualizer/alignn",
+   "build:/structure_visualizer/alignn",
+   "explore:/dielectric_function/alignn",
+   "predict:/magnetic/alignn",
+   "build:/structure_visualizer/alignn"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/alignn/query",
+   "build:/alignn/query",
+   "characterize:/magnetic/alignn"
+  ],
+  "non_json_input": [
+   "predict:/alignn/query"
+  ],
+  "exec_ok": 8,
+  "exec_err": {
+   "other": 1
+  },
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 14,
+  "prompt_tokens": 152726,
+  "elapsed_s": 1623.9
+ },
+ {
+  "task_id": "P01",
+  "rep": 1,
+  "n_calls": 18,
+  "n_discovery": 6,
+  "n_exec": 12,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/materials_explorer/search",
+   "explore:/materials_explorer/search",
+   "explore:/materials_explorer/search",
+   "explore:/materials_explorer/search",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "predict:/alignn/query"
+  ],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/alignn/query"
+  ],
+  "non_json_input": [
+   "predict:/alignn/query"
+  ],
+  "exec_ok": 11,
+  "exec_err": {
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "turn_limit",
+  "turns": 15,
+  "prompt_tokens": 112723,
+  "elapsed_s": 206.7
+ },
+ {
+  "task_id": "P01",
+  "rep": 2,
+  "n_calls": 20,
+  "n_discovery": 11,
+  "n_exec": 9,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "predict:/alignn/query",
+   "predict:/alignn/web_predict",
+   "build:/structure_visualizer/alignn",
+   "build:/structure_visualizer/alignn",
+   "predict:/effmass/alignn",
+   "build:/structure_visualizer/alignn",
+   "predict:/thermalcond/alignn",
+   "predict:/magnetic/alignn"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/alignn/query",
+   "build:/alignn/query"
+  ],
+  "non_json_input": [
+   "predict:/alignn/query",
+   "predict:/alignn/web_predict"
+  ],
+  "exec_ok": 6,
+  "exec_err": {
+   "other": 2,
+   "5xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "no_or_wrong_answer",
+  "turns": 15,
+  "prompt_tokens": 154363,
+  "elapsed_s": 1514.9
+ },
+ {
+  "task_id": "P03",
+  "rep": 0,
+  "n_calls": 8,
+  "n_discovery": 4,
+  "n_exec": 4,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize"
+  ],
+  "seq_ok": true,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {
+   "other": 3,
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 9,
+  "prompt_tokens": 66692,
+  "elapsed_s": 1523.7
+ },
+ {
+  "task_id": "P03",
+  "rep": 1,
+  "n_calls": 15,
+  "n_discovery": 5,
+  "n_exec": 10,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize"
+  ],
+  "seq_ok": true,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {
+   "other": 5,
+   "4xx": 5
+  },
+  "json_bad": 0,
+  "outcome": "required_step_failed",
+  "turns": 15,
+  "prompt_tokens": 139899,
+  "elapsed_s": 2543.4
+ },
+ {
+  "task_id": "P03",
+  "rep": 2,
+  "n_calls": 22,
+  "n_discovery": 8,
+  "n_exec": 14,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/md"
+  ],
+  "seq_ok": true,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [
+   "characterize:/structure_visualizer/alignn"
+  ],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {
+   "other": 8,
+   "4xx": 4
+  },
+  "json_bad": 0,
+  "outcome": "required_step_failed",
+  "turns": 15,
+  "prompt_tokens": 199932,
+  "elapsed_s": 4029.5
+ },
+ {
+  "task_id": "C01",
+  "rep": 0,
+  "n_calls": 8,
+  "n_discovery": 5,
+  "n_exec": 3,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/xrd"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/structure_visualizer/xrd"
+  ],
+  "non_json_input": [],
+  "exec_ok": 3,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 6,
+  "prompt_tokens": 45595,
+  "elapsed_s": 138.0
+ },
+ {
+  "task_id": "C01",
+  "rep": 1,
+  "n_calls": 9,
+  "n_discovery": 5,
+  "n_exec": 4,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/xrd",
+   "build:/structure_visualizer/to_conventional",
+   "build:/structure_visualizer/xrd"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 4,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 9,
+  "prompt_tokens": 89773,
+  "elapsed_s": 176.6
+ },
+ {
+  "task_id": "C01",
+  "rep": 2,
+  "n_calls": 6,
+  "n_discovery": 4,
+  "n_exec": 2,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/xrd"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 6,
+  "prompt_tokens": 44871,
+  "elapsed_s": 87.1
+ },
+ {
+  "task_id": "B01",
+  "rep": 0,
+  "n_calls": 9,
+  "n_discovery": 5,
+  "n_exec": 4,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/structure_visualizer/supercell"
+  ],
+  "non_json_input": [],
+  "exec_ok": 4,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 7,
+  "prompt_tokens": 53622,
+  "elapsed_s": 60.7
+ },
+ {
+  "task_id": "B01",
+  "rep": 1,
+  "n_calls": 7,
+  "n_discovery": 5,
+  "n_exec": 2,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/structure_visualizer/supercell"
+  ],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 6,
+  "prompt_tokens": 44459,
+  "elapsed_s": 138.1
+ },
+ {
+  "task_id": "B01",
+  "rep": 2,
+  "n_calls": 7,
+  "n_discovery": 4,
+  "n_exec": 3,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell",
+   "build:/structure_visualizer/supercell"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/structure_visualizer/supercell"
+  ],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 6,
+  "prompt_tokens": 47470,
+  "elapsed_s": 58.1
+ },
+ {
+  "task_id": "B02",
+  "rep": 0,
+  "n_calls": 9,
+  "n_discovery": 4,
+  "n_exec": 5,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell",
+   "build:/structure_visualizer/vacancy",
+   "build:/structure_visualizer/vacancy"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 4,
+  "exec_err": {
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 10,
+  "prompt_tokens": 117877,
+  "elapsed_s": 62.6
+ },
+ {
+  "task_id": "B02",
+  "rep": 1,
+  "n_calls": 10,
+  "n_discovery": 4,
+  "n_exec": 6,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell",
+   "build:/structure_visualizer/supercell",
+   "build:/structure_visualizer/vacancy",
+   "build:/structure_visualizer/vacancy"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/structure_visualizer/supercell"
+  ],
+  "non_json_input": [],
+  "exec_ok": 4,
+  "exec_err": {
+   "4xx": 2
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 11,
+  "prompt_tokens": 135684,
+  "elapsed_s": 87.1
+ },
+ {
+  "task_id": "B02",
+  "rep": 2,
+  "n_calls": 10,
+  "n_discovery": 5,
+  "n_exec": 5,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell",
+   "build:/structure_visualizer/vacancy",
+   "build:/structure_visualizer/vacancy"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/structure_visualizer/supercell"
+  ],
+  "non_json_input": [],
+  "exec_ok": 4,
+  "exec_err": {
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 11,
+  "prompt_tokens": 128964,
+  "elapsed_s": 67.5
+ },
+ {
+  "task_id": "W03",
+  "rep": 0,
+  "n_calls": 22,
+  "n_discovery": 12,
+  "n_exec": 10,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "build:/alignn_ff/optimize",
+   "apply:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize"
+  ],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/alignn_ff/optimize",
+   "explore:/slakonet/bandstructure",
+   "explore:/structure_visualizer/xrd",
+   "build:/alignn_ff/optimize",
+   "apply:/alignn_ff/optimize"
+  ],
+  "non_json_input": [],
+  "exec_ok": 7,
+  "exec_err": {
+   "other": 2,
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 15,
+  "prompt_tokens": 203187,
+  "elapsed_s": 1470.7
+ },
+ {
+  "task_id": "W03",
+  "rep": 1,
+  "n_calls": 24,
+  "n_discovery": 13,
+  "n_exec": 11,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/query",
+   "predict:/alignn_ff/optimize"
+  ],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/alignn_ff/optimize",
+   "explore:/structure_visualizer/xrd",
+   "build:/alignn_ff/optimize"
+  ],
+  "non_json_input": [
+   "predict:/alignn_ff/query"
+  ],
+  "exec_ok": 8,
+  "exec_err": {
+   "other": 2,
+   "4xx": 1
+  },
+  "json_bad": 0,
+  "outcome": "turn_limit",
+  "turns": 15,
+  "prompt_tokens": 295340,
+  "elapsed_s": 1140.3
+ },
+ {
+  "task_id": "W03",
+  "rep": 2,
+  "n_calls": 20,
+  "n_discovery": 10,
+  "n_exec": 10,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "explore:/jarvis_dft/query",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize"
+  ],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [
+   "/predict",
+   "/characterize"
+  ],
+  "wrong_category": [
+   "explore:/alignn_ff/optimize",
+   "build:/alignn_ff/optimize"
+  ],
+  "non_json_input": [],
+  "exec_ok": 7,
+  "exec_err": {
+   "4xx": 1,
+   "other": 2
+  },
+  "json_bad": 0,
+  "outcome": "turn_limit",
+  "turns": 15,
+  "prompt_tokens": 190208,
+  "elapsed_s": 1068.4
+ },
+ {
+  "task_id": "W04",
+  "rep": 0,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 0,
+  "prompt_tokens": 0,
+  "elapsed_s": 125.0
+ },
+ {
+  "task_id": "W04",
+  "rep": 1,
+  "n_calls": 21,
+  "n_discovery": 12,
+  "n_exec": 9,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell",
+   "build:/structure_visualizer/vacancy",
+   "build:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "build:/structure_visualizer/alignn",
+   "predict:/alignn_ff/query"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [
+   "/jarvis/query"
+  ],
+  "wrong_category": [
+   "explore:/structure_visualizer/supercell",
+   "build:/alignn_ff/optimize"
+  ],
+  "non_json_input": [
+   "predict:/alignn_ff/query"
+  ],
+  "exec_ok": 6,
+  "exec_err": {
+   "other": 3
+  },
+  "json_bad": 0,
+  "outcome": "no_or_wrong_answer",
+  "turns": 15,
+  "prompt_tokens": 185567,
+  "elapsed_s": 1866.5
+ },
+ {
+  "task_id": "W04",
+  "rep": 2,
+  "n_calls": 24,
+  "n_discovery": 13,
+  "n_exec": 11,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "explore:/jarvis_dft/query",
+   "build:/structure_visualizer/supercell",
+   "build:/structure_visualizer/vacancy",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/optimize",
+   "predict:/alignn_ff/query",
+   "build:/structure_visualizer/alignn",
+   "build:/structure_visualizer/alignn",
+   "predict:/alignn_ff/phonons",
+   "predict:/slakonet/bandstructure"
+  ],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [
+   "explore:/structure_visualizer/supercell"
+  ],
+  "non_json_input": [
+   "predict:/alignn_ff/query",
+   "predict:/slakonet/bandstructure"
+  ],
+  "exec_ok": 7,
+  "exec_err": {
+   "other": 4
+  },
+  "json_bad": 0,
+  "outcome": "no_or_wrong_answer",
+  "turns": 15,
+  "prompt_tokens": 191118,
+  "elapsed_s": 2690.6
+ },
+ {
+  "task_id": "A01",
+  "rep": 0,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": false,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 0,
+  "prompt_tokens": 0,
+  "elapsed_s": 125.1
+ },
+ {
+  "task_id": "A01",
+  "rep": 1,
+  "n_calls": 8,
+  "n_discovery": 3,
+  "n_exec": 5,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "predict:/protein_fold/predict",
+   "predict:/openfold/predict",
+   "predict:/openfold/predict",
+   "explore:/pdb_explorer/search",
+   "explore:/pdb_explorer/search"
+  ],
+  "seq_ok": true,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {
+   "5xx": 1,
+   "4xx": 2
+  },
+  "json_bad": 0,
+  "outcome": "required_step_failed",
+  "turns": 9,
+  "prompt_tokens": 65880,
+  "elapsed_s": 65.6
+ },
+ {
+  "task_id": "A01",
+  "rep": 2,
+  "n_calls": 9,
+  "n_discovery": 4,
+  "n_exec": 5,
+  "discovery_before_exec": true,
+  "exec_ops": [
+   "predict:/protein_fold/predict",
+   "predict:/openfold/predict",
+   "predict:/openfold/predict",
+   "explore:/pdb_explorer/search",
+   "explore:/pdb_explorer/search"
+  ],
+  "seq_ok": true,
+  "steps_ok": false,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 2,
+  "exec_err": {
+   "5xx": 1,
+   "4xx": 2
+  },
+  "json_bad": 0,
+  "outcome": "required_step_failed",
+  "turns": 10,
+  "prompt_tokens": 73833,
+  "elapsed_s": 73.8
+ },
+ {
+  "task_id": "N01",
+  "rep": 0,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "harness_error",
+  "turns": 0,
+  "prompt_tokens": 0,
+  "elapsed_s": 125.1
+ },
+ {
+  "task_id": "N01",
+  "rep": 1,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 1,
+  "prompt_tokens": 4216,
+  "elapsed_s": 6.6
+ },
+ {
+  "task_id": "N01",
+  "rep": 2,
+  "n_calls": 0,
+  "n_discovery": 0,
+  "n_exec": 0,
+  "discovery_before_exec": false,
+  "exec_ops": [],
+  "seq_ok": true,
+  "steps_ok": true,
+  "unknown_app": [],
+  "wrong_category": [],
+  "non_json_input": [],
+  "exec_ok": 0,
+  "exec_err": {},
+  "json_bad": 0,
+  "outcome": "success",
+  "turns": 1,
+  "prompt_tokens": 4216,
+  "elapsed_s": 8.2
+ }
+]

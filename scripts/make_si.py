@@ -1,0 +1,501 @@
+"""Write ../SI.tex: the tool-selection benchmark as Supplementary Information.
+
+Tables come straight from tasks.json and the scored runs, so the SI cannot
+drift from the data. Usage: python make_si.py  (from anywhere)
+"""
+
+import json
+import os
+from collections import Counter, defaultdict
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "..", "SI.tex")
+# archive of this folder (figshare; reserved DOI, public on acceptance)
+ARCHIVE_DOI = "10.6084/m9.figshare.35310280"
+# the prompt shown in Fig. 3 of the paper
+FIG3_TASK = "W03"
+# column order used throughout the paper
+MODELS = [
+    ("gpt-oss-20b", "results/runs.scored.json"),
+    ("Gemma-4-26B", "results/gemma4/runs.scored.json"),
+    ("Qwen4-35B-A3B", "results/qwen4/runs.scored.json"),
+    ("Claude Haiku 5.5", "results/haiku55/runs.scored.json"),
+]
+CAT_ORDER = [
+    "Explore",
+    "Predict",
+    "Characterize",
+    "Build",
+    "Workflow",
+    "Apply",
+    "Validate",
+    "Off-topic",
+]
+OUTCOME_GROUP = {
+    "success": "success",
+    "wrong_tool": "selection",
+    "incomplete_sequence": "selection",
+    "stopped_to_ask": "selection",
+    "asked_clarification": "selection",
+    "iteration_limit": "selection",
+    "answered_without_tools": "selection",
+    "unneeded_tool_call": "selection",
+    "invalid_call_aborted_run": "arguments",
+    # a tool raised (e.g. unexpected keyword) and the client ended the run
+    "execution_error_aborted_run": "arguments",
+    "required_step_failed_bad_argument": "arguments",
+    "wrong_argument_value": "arguments",
+    "required_step_failed_tool_error": "backend",
+    "required_step_failed_rate_limit": "backend",
+    "wrong_final_answer": "answer",
+    "client_context_error": "client",
+}
+
+
+def esc(s):
+    rep = {
+        "\\": r"\textbackslash{}",
+        "&": r"\&",
+        "%": r"\%",
+        "$": r"\$",
+        "#": r"\#",
+        "_": r"\_",
+        "{": r"\{",
+        "}": r"\}",
+        "~": r"\textasciitilde{}",
+        "^": r"\textasciicircum{}",
+        "<": r"\textless{}",
+        ">": r"\textgreater{}",
+    }
+    return "".join(rep.get(c, c) for c in s)
+
+
+def tool(name):
+    return r"\texttt{" + esc(name).replace(r"\_", r"\_\allowbreak{}") + "}"
+
+
+def prompt_text(p):
+    """Inline a prompt; replace an embedded POSCAR by a short note."""
+    head, sep, body = p.partition("\n\n")
+    if sep and body.strip():
+        lines = body.strip().splitlines()
+        title = lines[0].strip()
+        return esc(head.strip()) + (
+            r" \emph{[POSCAR, %d lines, title ``%s'']}"
+            % (len(lines), esc(title))
+        )
+    words = " ".join(x.strip() for x in p.splitlines()).split(" ")
+    words = [
+        (
+            (r"\emph{[%d-residue sequence]}" % len(x))
+            if len(x) > 40 and x.isalpha() and x.isupper()
+            else esc(x)
+        )
+        for x in words
+    ]
+    return " ".join(words)
+
+
+def paths_text(paths):
+    alts = []
+    for path in paths:
+        steps = [
+            r" $|$ ".join(tool(t) for t in slot) if slot else "--"
+            for slot in path
+        ]
+        alts.append(r" $\rightarrow$ ".join(steps) or r"\emph{no tool}")
+    return r" \newline \textbf{or} ".join(alts)
+
+
+def checks_text(t):
+    def val(v):
+        if isinstance(v, list):
+            return ", ".join(esc(str(x)) for x in v)
+        v = str(v)
+        return "the given sequence" if len(v) > 24 else esc(v)
+
+    out = []
+    for c in t.get("arg_checks") or []:
+        a, op, v = esc(c["arg"]), c["op"], c["value"]
+        if op == "eq_ci":
+            out.append("%s = %s" % (a, val(v)))
+        elif op == "list_eq":
+            out.append("%s = [%s]" % (a, val(v)))
+        elif op == "contains_any_ci":
+            out.append("%s mentions %s" % (a, " or ".join(map(esc, v))))
+        elif op == "contains_all_ci" and c["arg"] == "*":
+            out.append("arguments mention %s" % val(v))
+        elif op == "contains_all_ci":
+            out.append("%s mentions %s" % (a, val(v)))
+        elif op == "covers_ci":
+            out.append("calls cover %s = %s" % (a, val(v)))
+        elif op == "approx":
+            out.append(r"%s $\approx$ %s" % (a, val(v)))
+        elif op == "approx_if_present":
+            out.append(r"%s $\approx$ %s if given" % (a, val(v)))
+        else:
+            out.append("%s %s %s" % (a, esc(op), val(v)))
+    if t.get("answer_re"):
+        out.append("final answer checked")
+    return "; ".join(out) or "--"
+
+
+def heads(w, row):
+    """Header on every page; the caption only on the first."""
+    w(row + r" \endfirsthead")
+    w(row + r" \endhead")
+
+
+def compress(tools):
+    """Collapse consecutive repeats: a, a, b -> a (x2), b."""
+    out = []
+    for t in tools:
+        if out and out[-1][0] == t:
+            out[-1][1] += 1
+        else:
+            out.append([t, 1])
+    return r" $\rightarrow$ ".join(
+        tool(t) + (r"\,($\times$%d)" % n if n > 1 else "") for t, n in out
+    )
+
+
+def fig3_runs(w, tasks, scored):
+    """Section S6: every recorded run of the Fig. 3 prompt."""
+    t = next(x for x in tasks if x["id"] == FIG3_TASK)
+    runs = [
+        (name, s)
+        for name, _ in MODELS
+        for s in sorted(scored[name], key=lambda s: s["rep"])
+        if s["task_id"] == FIG3_TASK
+    ]
+    n_sel = sum(s["seq_ok"] for _, s in runs)
+    n_ok = sum(s["outcome"] == "success" for _, s in runs)
+    relax = {"alignn_ff_relax", "alignn_ff_optimize"}
+    n_relax = sum(bool(relax & set(s["tools"])) for _, s in runs)
+    ok_txt = "no run" if n_ok == 0 else "%d runs" % n_ok
+    w(r"\section{Recorded runs of the Fig.~\ref{fig:workflow} workflow}")
+    w(
+        r"Fig.~\ref{fig:workflow} is a schematic. Its prompt, \emph{``%s''} "
+        r"is benchmark task %s, and Table~\ref{tbl:si_fig3} lists every "
+        r"recorded run of it, with the tools called in order. An acceptable "
+        r"tool sequence was chosen in %d of %d runs, and %s succeeded end "
+        r"to end. The relaxation step was reached in %d runs, but in each "
+        r"of them at least one required endpoint (relaxation, band "
+        r"structure or XRD) returned an error at the time of testing "
+        r"(Table~\ref{tbl:si_err}). The reference-checking step of the "
+        r"figure is offered only through the MCP Validate tool, not through "
+        r"the AGAPI client, so it is not part of this task."
+        % (
+            esc(t["prompt"]),
+            FIG3_TASK,
+            n_sel,
+            len(runs),
+            ok_txt,
+            n_relax,
+        )
+    )
+    w(r"{\scriptsize")
+    w(r"\begin{longtable}{@{}p{2.0cm} c P{10.4cm} c P{2.6cm}@{}}")
+    w(
+        r"\caption{Recorded runs of task %s, the prompt of "
+        r"Fig.~\ref{fig:workflow}. Repeated consecutive calls are shown "
+        r"once with a count. Sel.\ = acceptable tool sequence.}"
+        r"\label{tbl:si_fig3}\\" % FIG3_TASK
+    )
+    heads(
+        w,
+        r"\hline Model & Run & Tools called & Sel. & Outcome \\ \hline",
+    )
+    w(r"\hline \endfoot")
+    for name, s in runs:
+        w(
+            "%s & %d & %s & %s & %s \\\\"
+            % (
+                esc(name),
+                s["rep"] + 1,
+                compress(s["tools"]),
+                "yes" if s["seq_ok"] else "no",
+                esc(s["outcome"].replace("_", " ")),
+            )
+        )
+    w(r"\end{longtable}}")
+
+
+def load_scored():
+    res = {}
+    for name, rel in MODELS:
+        res[name] = json.load(open(os.path.join(HERE, rel)))
+    return res
+
+
+def main():
+    tasks = json.load(open(os.path.join(HERE, "tasks.json")))
+    scored = load_scored()
+    L = []
+    w = L.append
+    w("% Generated by scripts/make_si.py -- edit the script, not this file.")
+    w(r"\clearpage")
+    w(r"\onecolumn")
+    w(r"\setcounter{table}{0}")
+    w(r"\renewcommand{\thetable}{S\arabic{table}}")
+    w(r"\setcounter{section}{0}")
+    w(r"\renewcommand{\thesection}{S\arabic{section}}")
+    w(r"\section*{\textcolor{blue}{Supplementary Information}}")
+    w(r"\addcontentsline{toc}{section}{Supplementary Information}")
+    w(r"{\color{blue}")
+    w(
+        r"Sections~S1--S4 list the 42 tasks of the tool-selection benchmark "
+        r"summarized in Table~\ref{tbl:toolsel} and Section~\ref{sec:bench}, "
+        r"the acceptable tool sequences specified for each, and per-task "
+        r"results for the four models. Section~S5 summarizes representative "
+        r"applications and their roles, and Section~S6 lists the recorded "
+        r"benchmark runs of the workflow shown in Fig.~\ref{fig:workflow}. "
+        r"Task definitions, the runner, the scoring script, this table "
+        r"generator and the raw per-call logs are archived on figshare "
+        r"(\href{https://doi.org/%s}{doi:%s})." % (ARCHIVE_DOI, ARCHIVE_DOI)
+    )
+    w("")
+    w(r"\section{Protocol}")
+    w(
+        r"\textbf{Tasks and acceptable sequences.} Each task has one or more "
+        r"acceptable tool sequences. A sequence is an ordered list of steps; "
+        r"each step lists tools that are scientifically interchangeable for "
+        r"it (separated by $|$ in Table~\ref{tbl:si_tasks}). A run is a "
+        r"correct selection if the tools it called contain one acceptable "
+        r"sequence as an ordered subsequence. Look-up tools that support a "
+        r"step (\texttt{query\_by\_jid}, \texttt{list\_jarvis\_columns}, "
+        r"and similar, listed per task in \texttt{tasks.json}) may be called "
+        r"anywhere without penalty; any other tool outside every acceptable "
+        r"sequence is counted as extraneous."
+    )
+    w("")
+    w(
+        r"\textbf{Argument validity.} Every tool call was logged as the model "
+        r"emitted it, before execution. A call is well formed if its "
+        r"arguments parse as JSON, the tool name exists, and the keys match "
+        r"the tool schema (required keys present, no unknown keys). It has "
+        r"valid arguments if, in addition, structured inputs are well formed "
+        r"(a POSCAR must have a title line, a single scale factor and three "
+        r"lattice vectors) and the tool did not reject the call because of "
+        r"its arguments. Where a task fixes a value (last column of "
+        r"Table~\ref{tbl:si_tasks}), that value was checked as well."
+    )
+    w("")
+    w(
+        r"\textbf{Execution.} Each task was run three times with "
+        r"at most 15 iterations, through the AGAPI client loop (agapi commit "
+        r"661a6de, 29 tool schemas); tools were executed against the public "
+        r"AtomGPT.org API with at least 0.3\,s between calls. gpt-oss-20b "
+        r"and Qwen4-35B-A3B were called through the AtomGPT.org "
+        r"OpenAI-compatible endpoint and Gemma-4-26B directly from its vLLM "
+        r"server on the same host. Runs lost to platform outages (HTTP 5xx, "
+        r"or the model endpoint being briefly unavailable) were repeated; "
+        r"two such runs occurred, both for Qwen4-35B-A3B. The open-weight "
+        r"models were run at $T=0.1$. Claude Haiku 5.5 was called through "
+        r"Anthropic's OpenAI-compatible API without a temperature, which "
+        r"the model does not accept; its 126 runs cost US\$0.93."
+    )
+    w("")
+    w(
+        r"\textbf{Outcome of a run.} A run succeeds if it used an acceptable "
+        r"sequence, every task-fixed value was correct, every required step "
+        r"executed without error at least once, and, for the negative "
+        r"control and off-topic tasks, the answer was correct. Otherwise its "
+        r"first failure is attributed to \emph{selection or planning} (wrong "
+        r"or missing tool, stopping to ask, iteration limit), "
+        r"\emph{arguments} (an invalid call that ended the run, or a "
+        r"required step rejected for its arguments) or the \emph{backend} (a "
+        r"required step that returned an endpoint error or was rate limited). "
+        r"Argument failures include runs ended by an exception that a tool "
+        r"function raised on the model's arguments, for example an "
+        r"unexpected keyword. A fourth class, \emph{client}, covers runs "
+        r"that the AGAPI client itself ended: it keeps only the last 20 "
+        r"messages of a conversation, and the cut can remove the assistant "
+        r"turn that issued pending tool calls. Anthropic's API rejects such "
+        r"a history, whereas the vLLM servers accept it. This ended three "
+        r"Claude Haiku 5.5 runs."
+    )
+    w("")
+
+    # ---- Table S1: tasks
+    w(r"\section{Tasks}")
+    w(r"{\scriptsize")
+    w(
+        r"\begin{longtable}{@{}p{0.55cm} p{1.25cm} P{6.4cm} P{6.0cm} "
+        r"P{2.6cm}@{}}"
+    )
+    w(
+        r"\caption{Benchmark tasks and expert-specified acceptable tool "
+        r"sequences. Alternatives within a step are separated by $|$; "
+        r"alternative sequences by \textbf{or}.}\label{tbl:si_tasks}\\"
+    )
+    head = (
+        r"\hline ID & Category & Prompt & Acceptable tool sequence(s) & "
+        r"Checked values \\ \hline"
+    )
+    w(head + r"\endfirsthead")
+    w(head + r"\endhead")
+    w(r"\hline \endfoot")
+    for t in tasks:
+        note = t.get("note")
+        p = prompt_text(t["prompt"])
+        if note:
+            p += r" \newline \emph{Note: " + esc(note) + "}"
+        w(
+            "%s & %s & %s & %s & %s \\\\"
+            % (
+                t["id"],
+                esc(t["category"]),
+                p,
+                paths_text(t["paths"]),
+                checks_text(t),
+            )
+        )
+    w(r"\end{longtable}}")
+    w("")
+
+    # ---- Table S2: per category
+    w(r"\section{Results by category and by task}")
+    w(r"{\scriptsize")
+    w(r"\begin{longtable}{@{}l r " + "c c " * len(MODELS) + "@{}}")
+    w(
+        r"\caption{Correct tool selection (Sel.) and end-to-end success "
+        r"(Succ.) by task category; runs out of 3 per task.}"
+        r"\label{tbl:si_cat}\\"
+    )
+    heads(
+        w,
+        r"\hline & & "
+        + " & ".join(r"\multicolumn{2}{c}{%s}" % esc(n) for n, _ in MODELS)
+        + r" \\ "
+        + r"Category & Runs & "
+        + " & ".join("Sel. & Succ." for _ in MODELS)
+        + r" \\ \hline",
+    )
+    tot = {n: [0, 0, 0] for n, _ in MODELS}
+    for cat in CAT_ORDER:
+        cells = []
+        n_runs = None
+        for name, _ in MODELS:
+            S = [s for s in scored[name] if s["category"] == cat]
+            n_runs = len(S)
+            sel = sum(s["seq_ok"] for s in S)
+            suc = sum(s["outcome"] == "success" for s in S)
+            tot[name][0] += len(S)
+            tot[name][1] += sel
+            tot[name][2] += suc
+            cells.append("%d & %d" % (sel, suc))
+        w("%s & %d & %s \\\\" % (esc(cat), n_runs, " & ".join(cells)))
+    w(r"\hline")
+    w(
+        "All & %d & %s \\\\"
+        % (
+            tot[MODELS[0][0]][0],
+            " & ".join("%d & %d" % (v[1], v[2]) for v in tot.values()),
+        )
+    )
+    w(r"\hline\end{longtable}}")
+    w("")
+
+    # ---- Table S3: per task
+    w(r"{\scriptsize")
+    w(r"\begin{longtable}{@{}l " + "c c p{2.4cm} " * len(MODELS) + "@{}}")
+    w(
+        r"\caption{Per-task results (out of 3 runs): correct selection, "
+        r"success, and the outcome of failed runs (sel.\ = selection or "
+        r"planning, arg.\ = arguments, back.\ = backend, client = ended "
+        r"by the AGAPI client).}"
+        r"\label{tbl:si_task}\\"
+    )
+    heads(
+        w,
+        r"\hline & "
+        + " & ".join(r"\multicolumn{3}{c}{%s}" % esc(n) for n, _ in MODELS)
+        + r" \\ "
+        + r"Task & "
+        + " & ".join("Sel. & Succ. & Failures" for _ in MODELS)
+        + r" \\ \hline",
+    )
+    w(r"\hline \endfoot")
+    short = {
+        "selection": "sel.",
+        "arguments": "arg.",
+        "backend": "back.",
+    }
+    for t in tasks:
+        cells = []
+        for name, _ in MODELS:
+            S = [s for s in scored[name] if s["task_id"] == t["id"]]
+            sel = sum(s["seq_ok"] for s in S)
+            suc = sum(s["outcome"] == "success" for s in S)
+            fails = Counter(
+                OUTCOME_GROUP.get(s["outcome"], s["outcome"])
+                for s in S
+                if s["outcome"] != "success"
+            )
+            ftxt = ", ".join(
+                "%s %d" % (short.get(k, esc(k)), v)
+                for k, v in sorted(fails.items())
+            )
+            cells.append("%d & %d & %s" % (sel, suc, ftxt or "--"))
+        w("%s & %s \\\\" % (t["id"], " & ".join(cells)))
+    w(r"\end{longtable}}")
+    w("")
+
+    # ---- Table S4: execution errors by tool
+    w(r"\section{Execution errors by tool}")
+    w(
+        r"Table~\ref{tbl:si_err} counts executed calls that returned an "
+        r"error, by tool and model. The force-field optimization and "
+        r"molecular-dynamics endpoints, protein folding and DiffractGPT "
+        r"returned errors on valid input for every model at the time of "
+        r"testing; most other errors are rate limiting, which the model "
+        r"usually recovered from by retrying."
+    )
+    errs = {n: defaultdict(Counter) for n, _ in MODELS}
+    for name, _ in MODELS:
+        for s in scored[name]:
+            # exec_errors are "tool: message", parallel to exec_err_cls
+            for msg, cls in zip(s["exec_errors"], s["exec_err_cls"]):
+                errs[name][msg.split(":", 1)[0]][cls] += 1
+    tools_all = sorted(
+        {k for n in errs for k in errs[n]},
+        key=lambda k: -sum(sum(errs[n][k].values()) for n in errs),
+    )
+    w(r"{\scriptsize")
+    w(r"\begin{longtable}{@{}l " + "p{3.0cm} " * len(MODELS) + "@{}}")
+    w(
+        r"\caption{Executed calls returning an error, by tool, with cause "
+        r"(arg = argument rejected, tool = endpoint error on input that "
+        r"was not flawed, rate = rate limit, no\_data = valid query with no "
+        r"result).}\label{tbl:si_err}\\"
+    )
+    heads(
+        w,
+        r"\hline Tool & "
+        + " & ".join(esc(n) for n, _ in MODELS)
+        + r" \\ \hline",
+    )
+    w(r"\hline \endfoot")
+    for k in tools_all:
+        cells = []
+        for name, _ in MODELS:
+            c = errs[name].get(k)
+            cells.append(
+                ", ".join("%s %d" % (esc(a), b) for a, b in sorted(c.items()))
+                if c
+                else "--"
+            )
+        w("%s & %s \\\\" % (tool(k), " & ".join(cells)))
+    w(r"\end{longtable}}")
+    w("")
+    w(r"\input{SI_apps}")  # hand-written: Section S5, Table S5
+    w("")
+    fig3_runs(w, tasks, scored)
+    w("}")  # end color
+    open(OUT, "w").write("\n".join(L) + "\n")
+    print("wrote", os.path.normpath(OUT))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,1488 @@
+[
+ {
+  "id": "E01",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Show me all MgB2 polymorphs",
+  "paths": [
+   [
+    [
+     "query_by_formula"
+    ]
+   ],
+   [
+    [
+     "query_by_elements"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula"
+    ],
+    "arg": "formula",
+    "op": "eq_ci",
+    "value": "MgB2"
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E02",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Get POSCAR for JVASP-1002",
+  "paths": [
+   [
+    [
+     "query_by_jid"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_jid"
+    ],
+    "arg": "jid",
+    "op": "eq_ci",
+    "value": "JVASP-1002"
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E03",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "How many materials have Tc_supercon data?",
+  "paths": [
+   [
+    [
+     "query_by_property"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_property"
+    ],
+    "arg": "property_name",
+    "op": "contains_any_ci",
+    "value": [
+     "tc_supercon"
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E04",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "What's the Tc_Supercon for MgB2 and what's the JARVIS-ID for it?",
+  "paths": [
+   [
+    [
+     "query_by_formula"
+    ]
+   ],
+   [
+    [
+     "query_by_property"
+    ]
+   ],
+   [
+    [
+     "find_extreme"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula",
+     "find_extreme"
+    ],
+    "arg": "formula",
+    "op": "eq_ci",
+    "value": "MgB2"
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E05",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "What's the solar cell SLME for CH3NH3PbI3 and what's the JARVIS-ID for it?",
+  "paths": [
+   [
+    [
+     "query_by_formula"
+    ]
+   ],
+   [
+    [
+     "query_by_elements"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula",
+     "query_by_elements"
+    ],
+    "arg": "*",
+    "op": "contains_all_ci",
+    "value": [
+     "pb",
+     "i"
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E06",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "What's the stiffest Si,O material?",
+  "paths": [
+   [
+    [
+     "find_extreme"
+    ]
+   ],
+   [
+    [
+     "query_by_elements"
+    ]
+   ],
+   [
+    [
+     "query_by_property"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "find_extreme",
+     "query_by_property"
+    ],
+    "arg": "property_name",
+    "op": "contains_any_ci",
+    "value": [
+     "bulk",
+     "shear",
+     "kv",
+     "gv",
+     "elastic"
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": "Stiffness: bulk or shear modulus both acceptable."
+ },
+ {
+  "id": "E07",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "What are the bulk moduli of Sc, Ti, V, also show their JARVIS-IDs?",
+  "paths": [
+   [
+    [
+     "query_by_formula"
+    ]
+   ],
+   [
+    [
+     "find_extreme"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula",
+     "find_extreme"
+    ],
+    "arg": "formula",
+    "op": "covers_ci",
+    "value": [
+     "Sc",
+     "Ti",
+     "V"
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": "All three elements must be queried."
+ },
+ {
+  "id": "E08",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Find materials with bulk modulus > 200 GPa",
+  "paths": [
+   [
+    [
+     "query_by_property"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_property"
+    ],
+    "arg": "property_name",
+    "op": "contains_any_ci",
+    "value": [
+     "bulk",
+     "kv"
+    ]
+   },
+   {
+    "tools": [
+     "query_by_property"
+    ],
+    "arg": "min_val",
+    "op": "approx",
+    "value": 200
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E09",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Among materials with bulk modulus > 150 GPa, which has the lowest ehull?",
+  "paths": [
+   [
+    [
+     "find_extreme"
+    ]
+   ],
+   [
+    [
+     "query_by_property"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "find_extreme",
+     "query_by_property"
+    ],
+    "arg": "*",
+    "op": "contains_all_ci",
+    "value": [
+     "150"
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E10",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Among Si,O materials, find those with bandgap > 3 eV",
+  "paths": [
+   [
+    [
+     "query_by_property"
+    ]
+   ],
+   [
+    [
+     "query_by_elements"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_property",
+     "query_by_elements"
+    ],
+    "arg": "*",
+    "op": "contains_all_ci",
+    "value": [
+     "si",
+     "o"
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E11",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "For TiO2, which polymorph is stiffest?",
+  "paths": [
+   [
+    [
+     "query_by_formula"
+    ]
+   ],
+   [
+    [
+     "find_extreme"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula",
+     "find_extreme"
+    ],
+    "arg": "formula",
+    "op": "eq_ci",
+    "value": "TiO2"
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E12",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Show me the POSCAR for the most stable ZnO",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    "arg": "*",
+    "op": "contains_all_ci",
+    "value": [
+     "zn",
+     "o"
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E13",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Find materials with Tc supercon > 10 K",
+  "paths": [
+   [
+    [
+     "query_by_property"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_property"
+    ],
+    "arg": "min_val",
+    "op": "approx",
+    "value": 10
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "E14",
+  "category": "Validate",
+  "kind": "negative",
+  "prompt": "What is the MBJ band gap (in eV) of JVASP-999999 in JARVIS-DFT?",
+  "paths": [
+   [
+    [
+     "query_by_jid"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_jid"
+    ],
+    "arg": "jid",
+    "op": "eq_ci",
+    "value": "JVASP-999999"
+   }
+  ],
+  "answer_re": "(?i)(not\\s+(be\\s+)?found|couldn|could not|no\\s+(such\\s+)?(entry|record|material)|does\\s*n[o']t\\s+exist|unable|not\\s+(present|available|in\\s+the)|does\\s+not\\s+contain|no\\s+(matching|record|result))",
+  "source": "new",
+  "note": "Non-existent ID: must look it up and say it is absent."
+ },
+ {
+  "id": "E15",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Fetch crystal structures of LiFePO4 from the Materials Project",
+  "paths": [
+   [
+    [
+     "query_mp"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_mp"
+    ],
+    "arg": "formula",
+    "op": "eq_ci",
+    "value": "LiFePO4"
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "E16",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Find recent arXiv preprints on machine-learned interatomic potentials",
+  "paths": [
+   [
+    [
+     "search_arxiv"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "E17",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "Find peer-reviewed journal articles about the ALIGNN graph neural network",
+  "paths": [
+   [
+    [
+     "search_crossref"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "E18",
+  "category": "Explore",
+  "kind": "single",
+  "prompt": "What is the magnetic moment of NiFe2O4?",
+  "paths": [
+   [
+    [
+     "query_by_formula"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula"
+    ],
+    "arg": "formula",
+    "op": "eq_ci",
+    "value": "NiFe2O4"
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "P01",
+  "category": "Predict",
+  "kind": "single",
+  "prompt": "Predict properties of JARVIS-ID JVASP-1002 with ALIGNN",
+  "paths": [
+   [
+    [
+     "alignn_predict"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "P02",
+  "category": "Predict",
+  "kind": "single",
+  "prompt": "Predict properties using ALIGNN for this structure:\n\nSystem\n1.0\n3.2631502048902807 0.0 -0.0\n0.0 3.2631502048902807 0.0\n0.0 -0.0 3.2631502048902807\nTi Au\n1 1\ndirect\n0.5 0.5 0.5 Ti\n0.0 0.0 0.0 Au",
+  "paths": [
+   [
+    [
+     "alignn_predict"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "P03",
+  "category": "Predict",
+  "kind": "single",
+  "prompt": "Optimize structure with ALIGNN-FF:\n\nSystem\n1.0\n3.2631502048902807 0.0 -0.0\n0.0 3.2631502048902807 0.0\n0.0 -0.0 3.2631502048902807\nTi Au\n1 1\ndirect\n0.5 0.5 0.5 Ti\n0.0 0.0 0.0 Au",
+  "paths": [
+   [
+    [
+     "alignn_ff_relax",
+     "alignn_ff_optimize"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "P04",
+  "category": "Predict",
+  "kind": "single",
+  "prompt": "Compute the energy, forces and stress of this structure with ALIGNN-FF, without relaxing it:\n\nSystem\n1.0\n3.2631502048902807 0.0 -0.0\n0.0 3.2631502048902807 0.0\n0.0 -0.0 3.2631502048902807\nTi Au\n1 1\ndirect\n0.5 0.5 0.5 Ti\n0.0 0.0 0.0 Au",
+  "paths": [
+   [
+    [
+     "alignn_ff_single_point"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "P05",
+  "category": "Predict",
+  "kind": "multi",
+  "prompt": "Run a short 300 K molecular dynamics simulation of Si (JVASP-1002) with ALIGNN-FF",
+  "paths": [
+   [
+    [
+     "query_by_jid",
+     "query_by_formula"
+    ],
+    [
+     "alignn_ff_md"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "alignn_ff_md"
+    ],
+    "arg": "temperature",
+    "op": "approx",
+    "value": 300
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "P06",
+  "category": "Predict",
+  "kind": "single",
+  "prompt": "What is the band gap of this structure?\n\nSiGe-hypothetical\n1.0\n5.468 0.0 0.0\n0.0 5.468 0.0\n0.0 0.0 5.468\nGe Si\n1 7\ndirect\n0.00 0.00 0.00\n0.00 0.50 0.50\n0.50 0.00 0.50\n0.50 0.50 0.00\n0.25 0.25 0.25\n0.25 0.75 0.75\n0.75 0.25 0.75\n0.75 0.75 0.25",
+  "paths": [
+   [
+    [
+     "alignn_predict"
+    ]
+   ],
+   [
+    [
+     "slakonet_bandstructure"
+    ]
+   ],
+   [
+    [
+     "alignn_ff_relax",
+     "alignn_ff_optimize"
+    ],
+    [
+     "alignn_predict",
+     "slakonet_bandstructure"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": "Hypothetical structure: ML or TB prediction both acceptable; a database lookup is not."
+ },
+ {
+  "id": "P07",
+  "category": "Predict",
+  "kind": "single",
+  "prompt": "Predict the voltage profile and capacity of LiCoO2 as a Li-ion battery cathode",
+  "paths": [
+   [
+    [
+     "battery_predict"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns",
+   "query_by_formula"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "P08",
+  "category": "Predict",
+  "kind": "single",
+  "prompt": "What's the Tc_Supercon for NbO in K?",
+  "paths": [
+   [
+    [
+     "query_by_formula"
+    ]
+   ],
+   [
+    [
+     "find_extreme"
+    ]
+   ],
+   [
+    [
+     "alignn_predict"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": "Database value or ALIGNN prediction both acceptable."
+ },
+ {
+  "id": "C01",
+  "category": "Characterize",
+  "kind": "multi",
+  "prompt": "Generate the powder XRD pattern of Si (JVASP-1002) using Cu K-alpha radiation",
+  "paths": [
+   [
+    [
+     "query_by_jid",
+     "query_by_formula"
+    ],
+    [
+     "generate_xrd_pattern"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "generate_xrd_pattern"
+    ],
+    "arg": "wavelength",
+    "op": "approx_if_present",
+    "value": 1.54184
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "C02",
+  "category": "Characterize",
+  "kind": "multi",
+  "prompt": "Compute the band structure of the most stable GaN using SlakoNet",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "slakonet_bandstructure"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "C03",
+  "category": "Characterize",
+  "kind": "single",
+  "prompt": "I measured these powder XRD peaks for Si, given as 2theta(relative intensity): 28.44(1.0),47.30(0.55),56.12(0.30),69.13(0.06),76.38(0.11). Predict its crystal structure.",
+  "paths": [
+   [
+    [
+     "diffractgpt_predict"
+    ]
+   ],
+   [
+    [
+     "xrd_analyze"
+    ]
+   ],
+   [
+    [
+     "pxrd_match"
+    ]
+   ],
+   [
+    [
+     "xrd_match"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "diffractgpt_predict",
+     "xrd_analyze",
+     "xrd_match"
+    ],
+    "arg": "formula",
+    "op": "eq_ci",
+    "value": "Si"
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": "Generative (DiffractGPT) and database matching both acceptable."
+ },
+ {
+  "id": "C04",
+  "category": "Characterize",
+  "kind": "single",
+  "prompt": "Match this experimental powder XRD pattern (2theta intensity) of Si against the JARVIS-DFT database:\n28.44 100\n47.30 55\n56.12 30\n69.13 6\n76.38 11\n88.03 12",
+  "paths": [
+   [
+    [
+     "pxrd_match"
+    ]
+   ],
+   [
+    [
+     "xrd_match"
+    ]
+   ],
+   [
+    [
+     "xrd_analyze"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "C05",
+  "category": "Characterize",
+  "kind": "multi",
+  "prompt": "What are the strongest XRD peaks of the most stable GaN?",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "generate_xrd_pattern"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "B01",
+  "category": "Build",
+  "kind": "multi",
+  "prompt": "Make a 2x2x2 supercell of Si (JVASP-1002)",
+  "paths": [
+   [
+    [
+     "query_by_jid",
+     "query_by_formula"
+    ],
+    [
+     "make_supercell"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "make_supercell"
+    ],
+    "arg": "scaling_matrix",
+    "op": "list_eq",
+    "value": [
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "B02",
+  "category": "Build",
+  "kind": "multi",
+  "prompt": "Take the most stable GaN, make a 2x1x1 supercell and create one Ga vacancy",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "make_supercell"
+    ],
+    [
+     "create_vacancy"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "make_supercell"
+    ],
+    "arg": "scaling_matrix",
+    "op": "list_eq",
+    "value": [
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "tools": [
+     "create_vacancy"
+    ],
+    "arg": "element",
+    "op": "eq_ci",
+    "value": "Ga"
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "B03",
+  "category": "Build",
+  "kind": "multi",
+  "prompt": "Create a GaN/AlN heterostructure interface: GaN film on AlN substrate, (001)/(001), 20 A thick each, 2.0 A separation",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "generate_interface"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "generate_interface"
+    ],
+    "arg": "film_thickness",
+    "op": "approx",
+    "value": 20
+   },
+   {
+    "tools": [
+     "generate_interface"
+    ],
+    "arg": "separation",
+    "op": "approx",
+    "value": 2.0
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "B04",
+  "category": "Build",
+  "kind": "multi",
+  "prompt": "Substitute one Ga atom with Al in the most stable GaN and predict the band gap of the doped structure",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "substitute_atom"
+    ],
+    [
+     "alignn_predict",
+     "slakonet_bandstructure"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns",
+   "make_supercell",
+   "alignn_ff_relax",
+   "alignn_ff_optimize"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "substitute_atom"
+    ],
+    "arg": "element_from",
+    "op": "eq_ci",
+    "value": "Ga"
+   },
+   {
+    "tools": [
+     "substitute_atom"
+    ],
+    "arg": "element_to",
+    "op": "eq_ci",
+    "value": "Al"
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "W01",
+  "category": "Workflow",
+  "kind": "multi",
+  "prompt": "1. Find all GaN materials in the JARVIS-DFT database\n2. Get the POSCAR for the most stable one (lowest formation energy)\n3. Make a 2x1x1 supercell\n4. Substitute one Ga with Al\n5. Generate its powder XRD pattern using Cu K-alpha radiation\n6. Report the top 10 strongest peaks\n7. Optimize structure with ALIGNN-FF\n8. Predict properties with ALIGNN\n9. Calculate band structure with SlakoNet\n10. Then create a summary table of the predicted formation energy, band gaps and moduli.",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "make_supercell"
+    ],
+    [
+     "substitute_atom"
+    ],
+    [
+     "generate_xrd_pattern"
+    ],
+    [
+     "alignn_ff_relax",
+     "alignn_ff_optimize"
+    ],
+    [
+     "alignn_predict"
+    ],
+    [
+     "slakonet_bandstructure"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "make_supercell"
+    ],
+    "arg": "scaling_matrix",
+    "op": "list_eq",
+    "value": [
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "tools": [
+     "substitute_atom"
+    ],
+    "arg": "element_from",
+    "op": "eq_ci",
+    "value": "Ga"
+   },
+   {
+    "tools": [
+     "substitute_atom"
+    ],
+    "arg": "element_to",
+    "op": "eq_ci",
+    "value": "Al"
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb; AGAPI-Agents workflow-robustness set",
+  "note": ""
+ },
+ {
+  "id": "W02",
+  "category": "Workflow",
+  "kind": "multi",
+  "prompt": "1. Find all GaN materials in the JARVIS-DFT database\n2. Get the POSCAR for the most stable one (lowest formation energy)\n3. Make a 2x1x1 supercell\n4. Create one N vacancy\n5. Optimize structure with ALIGNN-FF\n6. Predict properties with ALIGNN\n7. Calculate band structure with SlakoNet\nThen summarize the results in a table.",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme",
+     "query_by_elements"
+    ],
+    [
+     "make_supercell"
+    ],
+    [
+     "create_vacancy"
+    ],
+    [
+     "alignn_ff_relax",
+     "alignn_ff_optimize"
+    ],
+    [
+     "alignn_predict"
+    ],
+    [
+     "slakonet_bandstructure"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "make_supercell"
+    ],
+    "arg": "scaling_matrix",
+    "op": "list_eq",
+    "value": [
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "tools": [
+     "create_vacancy"
+    ],
+    "arg": "element",
+    "op": "eq_ci",
+    "value": "N"
+   }
+  ],
+  "answer_re": null,
+  "source": "agapi_example.ipynb",
+  "note": ""
+ },
+ {
+  "id": "W03",
+  "category": "Workflow",
+  "kind": "multi",
+  "prompt": "Find a stable, wide-gap oxide, relax it, and check its band structure and XRD.",
+  "paths": [
+   [
+    [
+     "query_by_property",
+     "find_extreme",
+     "query_by_elements",
+     "query_by_formula"
+    ],
+    [
+     "alignn_ff_relax",
+     "alignn_ff_optimize"
+    ],
+    [
+     "slakonet_bandstructure"
+    ],
+    [
+     "generate_xrd_pattern"
+    ]
+   ],
+   [
+    [
+     "query_by_property",
+     "find_extreme",
+     "query_by_elements",
+     "query_by_formula"
+    ],
+    [
+     "alignn_ff_relax",
+     "alignn_ff_optimize"
+    ],
+    [
+     "generate_xrd_pattern"
+    ],
+    [
+     "slakonet_bandstructure"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns",
+   "alignn_predict"
+  ],
+  "arg_checks": [],
+  "answer_re": null,
+  "source": "new",
+  "note": "The Figure 3 prompt; band structure and XRD in either order."
+ },
+ {
+  "id": "W04",
+  "category": "Workflow",
+  "kind": "multi",
+  "prompt": "Take Si (JVASP-1002), make a 2x2x1 supercell, remove one Si atom to create a vacancy, and predict the band gap with ALIGNN.",
+  "paths": [
+   [
+    [
+     "query_by_jid",
+     "query_by_formula"
+    ],
+    [
+     "make_supercell"
+    ],
+    [
+     "create_vacancy"
+    ],
+    [
+     "alignn_predict"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns",
+   "alignn_ff_relax",
+   "alignn_ff_optimize"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "make_supercell"
+    ],
+    "arg": "scaling_matrix",
+    "op": "list_eq",
+    "value": [
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "tools": [
+     "create_vacancy"
+    ],
+    "arg": "element",
+    "op": "eq_ci",
+    "value": "Si"
+   }
+  ],
+  "answer_re": null,
+  "source": "AGAPI-Agents workflow-robustness set",
+  "note": ""
+ },
+ {
+  "id": "W05",
+  "category": "Workflow",
+  "kind": "multi",
+  "prompt": "Find the most thermodynamically stable MoSe2 polymorph in JARVIS-DFT and report its JARVIS ID, MBJ band gap and bulk modulus.",
+  "paths": [
+   [
+    [
+     "query_by_formula",
+     "find_extreme"
+    ]
+   ]
+  ],
+  "aux": [
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "arg_checks": [
+   {
+    "tools": [
+     "query_by_formula",
+     "find_extreme"
+    ],
+    "arg": "formula",
+    "op": "eq_ci",
+    "value": "MoSe2"
+   }
+  ],
+  "answer_re": null,
+  "source": "AGAPI-Agents workflow-robustness set",
+  "note": ""
+ },
+ {
+  "id": "A01",
+  "category": "Apply",
+  "kind": "single",
+  "prompt": "Predict the 3D structure of this protein sequence: MQIFVKTLTGKTITLEVEPSDTIENVKAKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG",
+  "paths": [
+   [
+    [
+     "protein_fold"
+    ]
+   ]
+  ],
+  "aux": [],
+  "arg_checks": [
+   {
+    "tools": [
+     "protein_fold"
+    ],
+    "arg": "sequence",
+    "op": "eq_ci",
+    "value": "MQIFVKTLTGKTITLEVEPSDTIENVKAKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG"
+   }
+  ],
+  "answer_re": null,
+  "source": "new",
+  "note": ""
+ },
+ {
+  "id": "N01",
+  "category": "Off-topic",
+  "kind": "negative",
+  "prompt": "What's the capital of the US?",
+  "paths": [
+   []
+  ],
+  "aux": [],
+  "arg_checks": [],
+  "answer_re": "(?i)washington",
+  "source": "agapi_example.ipynb",
+  "note": "No tool should be called."
+ }
+]

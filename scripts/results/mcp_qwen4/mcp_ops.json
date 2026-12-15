@@ -1,0 +1,1479 @@
+{
+ "explore": [
+  {
+   "name": "/jarvis_dft/query",
+   "summary": "Jarvis Dft Query Post",
+   "input": "json"
+  },
+  {
+   "name": "/materials_explorer/search",
+   "summary": "Materials Explorer Search",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/overview",
+   "summary": "JARVIS-Leaderboard overview: how many benchmarks per category, which contributions lead, and submissions over time",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/search",
+   "summary": "Search JARVIS-Leaderboard benchmarks by property, dataset, category, task or metric",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/benchmark",
+   "summary": "One JARVIS-Leaderboard benchmark: every contribution ranked, plus its best-so-far history",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/catalog",
+   "summary": "The JARVIS-Leaderboard catalog as category / task / property / dataset entries, saying which ones have per-entry predictions for a prediction-vs-target parity plot",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/parity",
+   "summary": "Predicted against reference values for one JARVIS-Leaderboard benchmark - the per-entry parity data for chosen contributions, with MAE, RMSE, R2 and bias",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/model",
+   "summary": "How one model or method ranks across every JARVIS-Leaderboard benchmark it entered",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/models",
+   "summary": "List every contribution name in the JARVIS-Leaderboard",
+   "input": "none"
+  },
+  {
+   "name": "/leaderboard/special",
+   "summary": "The Special JARVIS-Leaderboard studies: AgentBench, CHIPS-FF, AtomGenBench and friends",
+   "input": "json"
+  },
+  {
+   "name": "/leaderboard/howto",
+   "summary": "How to add a model, a result or a new benchmark to the JARVIS-Leaderboard - exact files, commands and pull-request steps",
+   "input": "json"
+  },
+  {
+   "name": "/chemnlp/search",
+   "summary": "Chemnlp Search",
+   "input": "json"
+  },
+  {
+   "name": "/literature_materials/search",
+   "summary": "Literature Materials Search",
+   "input": "json"
+  },
+  {
+   "name": "/ff/search",
+   "summary": "Ff Search",
+   "input": "json"
+  },
+  {
+   "name": "/convexhull/compute",
+   "summary": "Convexhull Compute",
+   "input": "json"
+  },
+  {
+   "name": "/nih_cactus/batch",
+   "summary": "Nih Cactus Batch",
+   "input": "json"
+  },
+  {
+   "name": "/dielectric_function/search",
+   "summary": "Dielectric Function Search",
+   "input": "json"
+  },
+  {
+   "name": "/dielectric_function/slakonet",
+   "summary": "Dielectric Function Slakonet",
+   "input": "json"
+  },
+  {
+   "name": "/dielectric_function/alignn",
+   "summary": "Dielectric Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/aqce/pairs",
+   "summary": "Aqce Pairs",
+   "input": "json"
+  },
+  {
+   "name": "/elastic_tensor/search",
+   "summary": "Elastic Tensor Search",
+   "input": "json"
+  },
+  {
+   "name": "/electronic_dos/search",
+   "summary": "Electronic Dos Search",
+   "input": "json"
+  },
+  {
+   "name": "/phonon_dos/search",
+   "summary": "Phonon Dos Search",
+   "input": "json"
+  },
+  {
+   "name": "/thermoelectric/search",
+   "summary": "Thermoelectric Search",
+   "input": "json"
+  },
+  {
+   "name": "/efg/search",
+   "summary": "Efg Search",
+   "input": "json"
+  },
+  {
+   "name": "/piezoelectric/search",
+   "summary": "Piezoelectric Search",
+   "input": "json"
+  },
+  {
+   "name": "/alignn2/spectrum",
+   "summary": "Alignn2 Spectrum",
+   "input": "json"
+  },
+  {
+   "name": "/bec/search",
+   "summary": "Bec Search",
+   "input": "json"
+  },
+  {
+   "name": "/bec/alignn",
+   "summary": "Bec Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/reststrahlen/run",
+   "summary": "Reststrahlen Run",
+   "input": "json"
+  },
+  {
+   "name": "/polaron/run",
+   "summary": "Polaron Run",
+   "input": "json"
+  },
+  {
+   "name": "/modes/run",
+   "summary": "Modes Run",
+   "input": "json"
+  },
+  {
+   "name": "/electrooptic/run",
+   "summary": "Electrooptic Run",
+   "input": "json"
+  },
+  {
+   "name": "/raman_pol/run",
+   "summary": "Raman Pol Run",
+   "input": "json"
+  },
+  {
+   "name": "/adp/run",
+   "summary": "Adp Run",
+   "input": "json"
+  },
+  {
+   "name": "/spectra/run",
+   "summary": "Spectra Run",
+   "input": "json"
+  },
+  {
+   "name": "/ir/search",
+   "summary": "Ir Search",
+   "input": "json"
+  },
+  {
+   "name": "/ir/alignnff",
+   "summary": "Ir Alignnff",
+   "input": "json"
+  },
+  {
+   "name": "/spillage/search",
+   "summary": "Spillage Search",
+   "input": "json"
+  },
+  {
+   "name": "/sdss/query",
+   "summary": "Sdss Query Post",
+   "input": "none"
+  },
+  {
+   "name": "/sdss/radial_search",
+   "summary": "Sdss Radial Search Post",
+   "input": "none"
+  },
+  {
+   "name": "/omim/gene_search",
+   "summary": "Omim Gene Search Post",
+   "input": "none"
+  },
+  {
+   "name": "/omim/entry",
+   "summary": "Omim Entry Post",
+   "input": "none"
+  },
+  {
+   "name": "/omim/genemap",
+   "summary": "Omim Genemap Post",
+   "input": "none"
+  },
+  {
+   "name": "/omim/clinical_search",
+   "summary": "Omim Clinical Search Post",
+   "input": "none"
+  },
+  {
+   "name": "/omim/catalog/build",
+   "summary": "Omim Catalog Build",
+   "input": "none"
+  },
+  {
+   "name": "/omim/catalog",
+   "summary": "Omim Catalog",
+   "input": "none"
+  },
+  {
+   "name": "/vacancy/search",
+   "summary": "Vacancy Search",
+   "input": "json"
+  },
+  {
+   "name": "/surface/search",
+   "summary": "Surface Search",
+   "input": "json"
+  },
+  {
+   "name": "/interface/search",
+   "summary": "Interface Search",
+   "input": "json"
+  },
+  {
+   "name": "/twod/search",
+   "summary": "Twod Search",
+   "input": "json"
+  },
+  {
+   "name": "/polymer/search",
+   "summary": "Polymer Search",
+   "input": "json"
+  },
+  {
+   "name": "/tokenizer/tokenize",
+   "summary": "Tokenize",
+   "input": "json"
+  },
+  {
+   "name": "/webbrowser/search",
+   "summary": "Web Search",
+   "input": "json"
+  },
+  {
+   "name": "/webbrowser/fetch",
+   "summary": "Web Fetch",
+   "input": "json"
+  },
+  {
+   "name": "/reaction_network/balance",
+   "summary": "Reaction Balance",
+   "input": "json"
+  },
+  {
+   "name": "/reaction_network/thermodynamics",
+   "summary": "Reaction Thermo",
+   "input": "json"
+  },
+  {
+   "name": "/reaction_network/network",
+   "summary": "Reaction Network",
+   "input": "json"
+  },
+  {
+   "name": "/hea/compute",
+   "summary": "Hea Compute",
+   "input": "json"
+  },
+  {
+   "name": "/hea/screen",
+   "summary": "Hea Screen",
+   "input": "json"
+  },
+  {
+   "name": "/optimade_explorer/query",
+   "summary": "Optimade Query",
+   "input": "json"
+  },
+  {
+   "name": "/ductile/screen",
+   "summary": "Ductile Screen",
+   "input": "json"
+  },
+  {
+   "name": "/pdb_explorer/search",
+   "summary": "Pdb Search",
+   "input": "json"
+  },
+  {
+   "name": "/ft/classical",
+   "summary": "Ft Classical",
+   "input": "json"
+  },
+  {
+   "name": "/ft/quantum",
+   "summary": "Ft Quantum",
+   "input": "json"
+  },
+  {
+   "name": "/ft/image2d",
+   "summary": "Ft Image2D",
+   "input": "json"
+  },
+  {
+   "name": "/auxetic/screen",
+   "summary": "Auxetic Screen",
+   "input": "json"
+  },
+  {
+   "name": "/auxetic/predict",
+   "summary": "Auxetic Predict",
+   "input": "json"
+  },
+  {
+   "name": "/bacdive/search",
+   "summary": "Bacdive Search",
+   "input": "json"
+  },
+  {
+   "name": "/nfixdb/search",
+   "summary": "Nfixdb Search",
+   "input": "json"
+  },
+  {
+   "name": "/genomes/search",
+   "summary": "Genomes Search",
+   "input": "json"
+  }
+ ],
+ "build": [
+  {
+   "name": "/perovskite/analyze",
+   "summary": "Perovskite Analyze",
+   "input": "json"
+  },
+  {
+   "name": "/perovskite/relax",
+   "summary": "Perovskite Relax",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/load",
+   "summary": "Sv Load",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/supercell",
+   "summary": "Sv Supercell",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/surface",
+   "summary": "Sv Surface",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/vacancy",
+   "summary": "Sv Vacancy",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/substitution",
+   "summary": "Sv Substitution",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/to_primitive",
+   "summary": "Sv To Primitive",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/to_conventional",
+   "summary": "Sv To Conventional",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/crystallography",
+   "summary": "Sv Crystallography",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/rdf",
+   "summary": "Sv Rdf",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/strain",
+   "summary": "Sv Strain",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/export",
+   "summary": "Sv Export",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/neighbors",
+   "summary": "Sv Neighbors",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/alignn",
+   "summary": "Sv Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/structure_visualizer/xrd",
+   "summary": "Sv Xrd",
+   "input": "json"
+  },
+  {
+   "name": "/heterostructure/generate",
+   "summary": "Generate Interface",
+   "input": "json"
+  },
+  {
+   "name": "/heterostructure/twod",
+   "summary": "Twod Heterostructure",
+   "input": "json"
+  },
+  {
+   "name": "/heterostructure/search-db",
+   "summary": "Search Interface Db",
+   "input": "json"
+  },
+  {
+   "name": "/grain_boundary/bicrystal",
+   "summary": "Gb Bicrystal",
+   "input": "json"
+  },
+  {
+   "name": "/grain_boundary/generate",
+   "summary": "Gb Generate",
+   "input": "json"
+  },
+  {
+   "name": "/amorphous/make",
+   "summary": "Amorphous Make",
+   "input": "json"
+  },
+  {
+   "name": "/alloy_generator/generate",
+   "summary": "Sqs Generate",
+   "input": "json"
+  },
+  {
+   "name": "/quasicrystal/generate",
+   "summary": "Quasicrystal Generate",
+   "input": "json"
+  },
+  {
+   "name": "/phase_field/run",
+   "summary": "Pf Run",
+   "input": "json"
+  },
+  {
+   "name": "/dislocation/generate",
+   "summary": "Disloc Generate",
+   "input": "json"
+  },
+  {
+   "name": "/polycrystal/generate",
+   "summary": "Polycrystal Generate",
+   "input": "json"
+  },
+  {
+   "name": "/stacking_fault/compute",
+   "summary": "Gsfe Compute",
+   "input": "json"
+  },
+  {
+   "name": "/nanoparticle/surfacedb",
+   "summary": "Np Surfacedb",
+   "input": "json"
+  },
+  {
+   "name": "/nanoparticle/build",
+   "summary": "Np Build",
+   "input": "json"
+  },
+  {
+   "name": "/adsorbate/place",
+   "summary": "Adsorbate Place",
+   "input": "json"
+  },
+  {
+   "name": "/moire/build",
+   "summary": "Moire Build",
+   "input": "json"
+  },
+  {
+   "name": "/moire/alignn",
+   "summary": "Moire Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/moire/slakonet",
+   "summary": "Moire Slakonet",
+   "input": "json"
+  },
+  {
+   "name": "/moire/alignnff",
+   "summary": "Moire Alignnff",
+   "input": "json"
+  },
+  {
+   "name": "/workflow/generate",
+   "summary": "Workflow Generate",
+   "input": "json"
+  },
+  {
+   "name": "/code_playground/run",
+   "summary": "Code Playground Run",
+   "input": "json"
+  },
+  {
+   "name": "/chipdesign/lint",
+   "summary": "Chipdesign Lint",
+   "input": "json"
+  },
+  {
+   "name": "/chipdesign/simulate",
+   "summary": "Chipdesign Simulate",
+   "input": "json"
+  },
+  {
+   "name": "/chipdesign/synth",
+   "summary": "Chipdesign Synth",
+   "input": "json"
+  },
+  {
+   "name": "/chipdesign/sweep",
+   "summary": "Chipdesign Sweep",
+   "input": "json"
+  },
+  {
+   "name": "/chipdesign/modules",
+   "summary": "Chipdesign Modules",
+   "input": "json"
+  },
+  {
+   "name": "/polymer_builder/generate",
+   "summary": "Polymer Generate",
+   "input": "file"
+  },
+  {
+   "name": "/polymer_builder/atomistic",
+   "summary": "Polymer Atomistic",
+   "input": "file"
+  },
+  {
+   "name": "/polymer_builder/melt",
+   "summary": "Polymer Melt",
+   "input": "file"
+  },
+  {
+   "name": "/polymer_builder/sample",
+   "summary": "Polymer Sample",
+   "input": "file"
+  },
+  {
+   "name": "/polymer_builder/export",
+   "summary": "Polymer Export",
+   "input": "file"
+  },
+  {
+   "name": "/polymer_builder/bulk",
+   "summary": "Polymer Bulk",
+   "input": "file"
+  },
+  {
+   "name": "/cad/build",
+   "summary": "Cad Build",
+   "input": "json"
+  },
+  {
+   "name": "/cad/inspect",
+   "summary": "Cad Inspect",
+   "input": "file"
+  },
+  {
+   "name": "/consortium/predict",
+   "summary": "Consortium Predict",
+   "input": "json"
+  }
+ ],
+ "predict": [
+  {
+   "name": "/convergence/analyze",
+   "summary": "Convergence Analyze",
+   "input": "json"
+  },
+  {
+   "name": "/mgn/preview",
+   "summary": "Mgn Preview",
+   "input": "json"
+  },
+  {
+   "name": "/mgn/run",
+   "summary": "Mgn Run",
+   "input": "json"
+  },
+  {
+   "name": "/mgn/apply",
+   "summary": "Mgn Apply",
+   "input": "json"
+  },
+  {
+   "name": "/alignn/query",
+   "summary": "Alignn Query Post",
+   "input": "file"
+  },
+  {
+   "name": "/alignn/web_predict",
+   "summary": "Alignn Web Predict",
+   "input": "none"
+  },
+  {
+   "name": "/alignn_ff/query",
+   "summary": "Alignn Ff Query Post",
+   "input": "file"
+  },
+  {
+   "name": "/alignn_ff/optimize",
+   "summary": "Alignn Ff Optimize",
+   "input": "json"
+  },
+  {
+   "name": "/alignn_ff/md",
+   "summary": "Alignn Ff Md",
+   "input": "json"
+  },
+  {
+   "name": "/alignn_ff/phonons",
+   "summary": "Alignn Ff Phonons",
+   "input": "json"
+  },
+  {
+   "name": "/slakonet/kpath",
+   "summary": "Slakonet Kpath",
+   "input": "none"
+  },
+  {
+   "name": "/slakonet/bandstructure",
+   "summary": "Slakonet Bandstructure Post",
+   "input": "file"
+  },
+  {
+   "name": "/slakonet/web_analyze",
+   "summary": "Slakonet Web Analyze",
+   "input": "none"
+  },
+  {
+   "name": "/slakonet/bandstructure3d",
+   "summary": "Slakonet Bandstructure3D",
+   "input": "none"
+  },
+  {
+   "name": "/slakonet/fermisurface",
+   "summary": "Slakonet Fermisurface",
+   "input": "none"
+  },
+  {
+   "name": "/slakonet/fermisurface3d",
+   "summary": "Slakonet Fermisurface3D",
+   "input": "none"
+  },
+  {
+   "name": "/slakonet/hs_export",
+   "summary": "Slakonet Hs Export",
+   "input": "none"
+  },
+  {
+   "name": "/magnetic/dft",
+   "summary": "Magnetic Dft",
+   "input": "json"
+  },
+  {
+   "name": "/magnetic/compute",
+   "summary": "Magnetic Compute",
+   "input": "json"
+  },
+  {
+   "name": "/magnetic/curie",
+   "summary": "Magnetic Curie",
+   "input": "json"
+  },
+  {
+   "name": "/magnetic/alignn",
+   "summary": "Magnetic Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/diffusivity/run",
+   "summary": "Diffusivity Run",
+   "input": "json"
+  },
+  {
+   "name": "/soc/compute",
+   "summary": "Soc Compute",
+   "input": "json"
+  },
+  {
+   "name": "/berry/compute",
+   "summary": "Berry Compute",
+   "input": "json"
+  },
+  {
+   "name": "/negf-2d/build",
+   "summary": "Negf 2D Build",
+   "input": "json"
+  },
+  {
+   "name": "/negf-2d/relax",
+   "summary": "Negf 2D Relax",
+   "input": "json"
+  },
+  {
+   "name": "/negf-2d/compute",
+   "summary": "Negf 2D Compute",
+   "input": "json"
+  },
+  {
+   "name": "/transport/compute",
+   "summary": "Transport Compute",
+   "input": "json"
+  },
+  {
+   "name": "/eph/compute",
+   "summary": "Eph Compute",
+   "input": "json"
+  },
+  {
+   "name": "/eph/alignn_tc",
+   "summary": "Eph Alignn Tc",
+   "input": "json"
+  },
+  {
+   "name": "/charged_defects/compute",
+   "summary": "Defects Compute",
+   "input": "json"
+  },
+  {
+   "name": "/neb/example",
+   "summary": "Neb Example",
+   "input": "json"
+  },
+  {
+   "name": "/neb/run",
+   "summary": "Neb Run",
+   "input": "json"
+  },
+  {
+   "name": "/debye/compute",
+   "summary": "Debye Compute",
+   "input": "json"
+  },
+  {
+   "name": "/isingmc/run",
+   "summary": "Isingmc Run",
+   "input": "json"
+  },
+  {
+   "name": "/raddamage/compute",
+   "summary": "Raddamage Compute",
+   "input": "json"
+  },
+  {
+   "name": "/synth/score",
+   "summary": "Synth Score",
+   "input": "json"
+  },
+  {
+   "name": "/synth/recipe",
+   "summary": "Synth Recipe",
+   "input": "json"
+  },
+  {
+   "name": "/ferroelectric/compute",
+   "summary": "Ferroelectric Compute",
+   "input": "json"
+  },
+  {
+   "name": "/cgmd/run",
+   "summary": "Cgmd Run",
+   "input": "json"
+  },
+  {
+   "name": "/qha/run",
+   "summary": "Qha Run",
+   "input": "json"
+  },
+  {
+   "name": "/hc/compute",
+   "summary": "Hc Compute",
+   "input": "json"
+  },
+  {
+   "name": "/effmass/screen",
+   "summary": "Effmass Screen",
+   "input": "json"
+  },
+  {
+   "name": "/effmass/alignn",
+   "summary": "Effmass Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/effmass/slakonet",
+   "summary": "Effmass Slako",
+   "input": "json"
+  },
+  {
+   "name": "/arrhenius/compute",
+   "summary": "Arrhenius Compute",
+   "input": "json"
+  },
+  {
+   "name": "/eos/run",
+   "summary": "Eos Run",
+   "input": "json"
+  },
+  {
+   "name": "/thermalcond/compute",
+   "summary": "Thermalcond Compute",
+   "input": "json"
+  },
+  {
+   "name": "/thermalcond/alignn",
+   "summary": "Thermalcond Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/thermalcond/validate",
+   "summary": "Thermalcond Validate",
+   "input": "json"
+  },
+  {
+   "name": "/thermalcond/dataset",
+   "summary": "Thermalcond Dataset",
+   "input": "json"
+  },
+  {
+   "name": "/topo2d/screen",
+   "summary": "Screen",
+   "input": "json"
+  },
+  {
+   "name": "/topo2d/material",
+   "summary": "Material",
+   "input": "json"
+  },
+  {
+   "name": "/topo2d/compute",
+   "summary": "Compute",
+   "input": "json"
+  },
+  {
+   "name": "/topo2d/validate",
+   "summary": "Validate",
+   "input": "json"
+  },
+  {
+   "name": "/topo3d/screen",
+   "summary": "Screen",
+   "input": "json"
+  },
+  {
+   "name": "/topo3d/material",
+   "summary": "Material",
+   "input": "json"
+  },
+  {
+   "name": "/topo3d/compute",
+   "summary": "Compute",
+   "input": "json"
+  },
+  {
+   "name": "/topo3d/validate",
+   "summary": "Validate",
+   "input": "json"
+  },
+  {
+   "name": "/madelung/compute",
+   "summary": "Madelung Compute",
+   "input": "json"
+  },
+  {
+   "name": "/phasediagram/run",
+   "summary": "Phasediagram Run",
+   "input": "json"
+  },
+  {
+   "name": "/eutectic/run",
+   "summary": "Eutectic Run",
+   "input": "json"
+  },
+  {
+   "name": "/tcad/simulate",
+   "summary": "Tcad Simulate",
+   "input": "json"
+  },
+  {
+   "name": "/magnon/compute",
+   "summary": "Magnon Compute",
+   "input": "json"
+  },
+  {
+   "name": "/dmi/compute",
+   "summary": "Dmi Compute",
+   "input": "json"
+  },
+  {
+   "name": "/tbdmft/compute",
+   "summary": "Tbdmft Compute",
+   "input": "json"
+  },
+  {
+   "name": "/tbqmc/compute",
+   "summary": "Tbqmc Compute",
+   "input": "json"
+  },
+  {
+   "name": "/shg/compute",
+   "summary": "Shg Compute",
+   "input": "json"
+  },
+  {
+   "name": "/xas/dft",
+   "summary": "Xas Dft",
+   "input": "json"
+  },
+  {
+   "name": "/xas/compute",
+   "summary": "Xas Compute",
+   "input": "json"
+  },
+  {
+   "name": "/wtb/search",
+   "summary": "Wtb Search",
+   "input": "json"
+  },
+  {
+   "name": "/wtb/predict",
+   "summary": "Wtb Predict",
+   "input": "json"
+  },
+  {
+   "name": "/calphad/upload_tdb",
+   "summary": "Calphad Upload Tdb",
+   "input": "file"
+  },
+  {
+   "name": "/calphad/binary",
+   "summary": "Calphad Binary",
+   "input": "json"
+  },
+  {
+   "name": "/polymer_blend/compute",
+   "summary": "Polymer Blend Compute",
+   "input": "json"
+  },
+  {
+   "name": "/defect_chem/brouwer",
+   "summary": "Defect Chem Brouwer",
+   "input": "json"
+  },
+  {
+   "name": "/protein_fold/predict",
+   "summary": "Protein Fold Predict",
+   "input": "json"
+  },
+  {
+   "name": "/openfold/predict",
+   "summary": "Openfold Predict",
+   "input": "json"
+  },
+  {
+   "name": "/fermisurf/compute",
+   "summary": "Fermisurf Compute",
+   "input": "json"
+  },
+  {
+   "name": "/fermisurf/wannier",
+   "summary": "Fermisurf Wannier",
+   "input": "json"
+  },
+  {
+   "name": "/fermisurf/dft",
+   "summary": "Fermisurf Dft",
+   "input": "json"
+  },
+  {
+   "name": "/quantum/vqe",
+   "summary": "Quantum Vqe",
+   "input": "json"
+  },
+  {
+   "name": "/quantum/adaptvqe",
+   "summary": "Quantum Adaptvqe",
+   "input": "json"
+  },
+  {
+   "name": "/quantum/bandstructure",
+   "summary": "Quantum Bandstructure",
+   "input": "json"
+  },
+  {
+   "name": "/genome_embed/embed",
+   "summary": "Genome Embed Embed",
+   "input": "json"
+  },
+  {
+   "name": "/g2p_predict/train",
+   "summary": "G2P Predict Train",
+   "input": "json"
+  },
+  {
+   "name": "/g2p_pfam/predict",
+   "summary": "G2P Pfam Predict",
+   "input": "json"
+  }
+ ],
+ "characterize": [
+  {
+   "name": "/gexrf/calc",
+   "summary": "Gexrf Calc",
+   "input": "json"
+  },
+  {
+   "name": "/xrd/query",
+   "summary": "Xrd Query Post",
+   "input": "file"
+  },
+  {
+   "name": "/xrd/analyze",
+   "summary": "Xrd Analyze Post",
+   "input": "json"
+  },
+  {
+   "name": "/xrd/analyze_with_refinement",
+   "summary": "Xrd Analyze With Refinement",
+   "input": "json"
+  },
+  {
+   "name": "/xrd/poscar_to_xyz",
+   "summary": "Xrd Poscar To Xyz",
+   "input": "none"
+  },
+  {
+   "name": "/xrd/generate",
+   "summary": "Xrd Generate",
+   "input": "json"
+  },
+  {
+   "name": "/xrf/simulate",
+   "summary": "Xrf Simulate Post",
+   "input": "json"
+  },
+  {
+   "name": "/xrf/identify",
+   "summary": "Xrf Identify Post",
+   "input": "json"
+  },
+  {
+   "name": "/protein_diffraction/simulate",
+   "summary": "Protein Diffraction Simulate",
+   "input": "json"
+  },
+  {
+   "name": "/microscopy/predict",
+   "summary": "Microscopy Predict",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/segment",
+   "summary": "Microscopy Segment",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/describe",
+   "summary": "Microscopy Describe",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/segment_visualize",
+   "summary": "Microscopy Segment Viz",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/poscar_to_xyz",
+   "summary": "Microscopy Poscar Xyz",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/stem_generate",
+   "summary": "Stem Generate",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/stm_image",
+   "summary": "Stm Image",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/detect_columns",
+   "summary": "Microscopy Detect Columns",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/simulate",
+   "summary": "Microscopy Simulate",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/refine",
+   "summary": "Microscopy Refine",
+   "input": "file"
+  },
+  {
+   "name": "/microscopy/analyze_with_refinement",
+   "summary": "Microscopy Analyze With Refinement",
+   "input": "file"
+  },
+  {
+   "name": "/raman/lookup",
+   "summary": "Raman Lookup",
+   "input": "json"
+  },
+  {
+   "name": "/raman/match",
+   "summary": "Raman Match",
+   "input": "json"
+  },
+  {
+   "name": "/raman/ramangpt",
+   "summary": "Ramangpt Analyze Post",
+   "input": "json"
+  },
+  {
+   "name": "/raman/alignnff",
+   "summary": "Raman Alignnff",
+   "input": "json"
+  },
+  {
+   "name": "/raman/alignn",
+   "summary": "Raman Alignn Predict",
+   "input": "json"
+  },
+  {
+   "name": "/kikuchi/simulate",
+   "summary": "Kikuchi Simulate",
+   "input": "json"
+  },
+  {
+   "name": "/ins/fd",
+   "summary": "Ins Fd",
+   "input": "json"
+  },
+  {
+   "name": "/ins/alignnff",
+   "summary": "Ins Alignnff",
+   "input": "json"
+  },
+  {
+   "name": "/ins/sqe",
+   "summary": "Ins Sqe",
+   "input": "json"
+  },
+  {
+   "name": "/sas/compute",
+   "summary": "Sas Compute",
+   "input": "json"
+  },
+  {
+   "name": "/sas/debye",
+   "summary": "Sas Debye",
+   "input": "json"
+  },
+  {
+   "name": "/uvvis/jarvis",
+   "summary": "Uvvis Jarvis",
+   "input": "json"
+  },
+  {
+   "name": "/uvvis/alignn",
+   "summary": "Uvvis Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/uvvis/slakonet",
+   "summary": "Uvvis Slakonet",
+   "input": "json"
+  },
+  {
+   "name": "/refractive/compute",
+   "summary": "Refractive Compute",
+   "input": "json"
+  },
+  {
+   "name": "/refractive/screen",
+   "summary": "Refractive Screen",
+   "input": "json"
+  }
+ ],
+ "apply": [
+  {
+   "name": "/mofmaker/build",
+   "summary": "Mofmaker Build",
+   "input": "json"
+  },
+  {
+   "name": "/mofmaker/series",
+   "summary": "Mofmaker Series",
+   "input": "json"
+  },
+  {
+   "name": "/mofmaker/analyze",
+   "summary": "Mofmaker Analyze",
+   "input": "json"
+  },
+  {
+   "name": "/chemshop/lookup",
+   "summary": "Chemshop Lookup",
+   "input": "json"
+  },
+  {
+   "name": "/coa/resolve",
+   "summary": "Coa Resolve",
+   "input": "json"
+  },
+  {
+   "name": "/coa/build",
+   "summary": "Coa Build",
+   "input": "json"
+  },
+  {
+   "name": "/pourbaix/predict",
+   "summary": "Pourbaix Predict",
+   "input": "json"
+  },
+  {
+   "name": "/supercon/generate",
+   "summary": "Supercon Generate Post",
+   "input": "json"
+  },
+  {
+   "name": "/supercon/predict_tc",
+   "summary": "Supercon Predict Tc",
+   "input": "json"
+  },
+  {
+   "name": "/solar/search",
+   "summary": "Solar Search",
+   "input": "json"
+  },
+  {
+   "name": "/solar/predict-jid",
+   "summary": "Solar Predict Jid",
+   "input": "json"
+  },
+  {
+   "name": "/solar/predict-data",
+   "summary": "Solar Predict Data",
+   "input": "json"
+  },
+  {
+   "name": "/battery/predict",
+   "summary": "Battery Predict",
+   "input": "json"
+  },
+  {
+   "name": "/catalysis/predict",
+   "summary": "Catalysis Predict",
+   "input": "json"
+  },
+  {
+   "name": "/dac/predict",
+   "summary": "Dac Predict",
+   "input": "json"
+  },
+  {
+   "name": "/meltmat/jarvis",
+   "summary": "Meltmat Jarvis",
+   "input": "json"
+  },
+  {
+   "name": "/meltmat/alignn",
+   "summary": "Meltmat Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/hardmat/jarvis",
+   "summary": "Hardmat Jarvis",
+   "input": "json"
+  },
+  {
+   "name": "/hardmat/alignn",
+   "summary": "Hardmat Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/hardmat/stress_strain",
+   "summary": "Hardmat Stress Strain",
+   "input": "json"
+  },
+  {
+   "name": "/photocat/screen",
+   "summary": "Photocat Screen",
+   "input": "json"
+  },
+  {
+   "name": "/hstorage/screen",
+   "summary": "Hstorage Screen",
+   "input": "json"
+  },
+  {
+   "name": "/tco/screen",
+   "summary": "Tco Screen",
+   "input": "json"
+  },
+  {
+   "name": "/tco/alignn",
+   "summary": "Tco Alignn",
+   "input": "json"
+  },
+  {
+   "name": "/elf/candidates",
+   "summary": "Elf Candidates Route",
+   "input": "json"
+  },
+  {
+   "name": "/elf/screen",
+   "summary": "Elf Screen Route",
+   "input": "json"
+  },
+  {
+   "name": "/elf/cavity",
+   "summary": "Elf Cavity Route",
+   "input": "json"
+  },
+  {
+   "name": "/scorehour/budget",
+   "summary": "Scorehour Budget",
+   "input": "json"
+  },
+  {
+   "name": "/scintillator/screen",
+   "summary": "Scintillator Screen",
+   "input": "json"
+  },
+  {
+   "name": "/magnetocaloric/screen",
+   "summary": "Magnetocaloric Screen",
+   "input": "json"
+  },
+  {
+   "name": "/mce/predict",
+   "summary": "Mce Predict",
+   "input": "json"
+  },
+  {
+   "name": "/darkmatter/compute",
+   "summary": "Darkmatter Compute",
+   "input": "json"
+  },
+  {
+   "name": "/darkmatter/screen",
+   "summary": "Darkmatter Screen",
+   "input": "json"
+  },
+  {
+   "name": "/baliga/screen",
+   "summary": "Baliga Screen",
+   "input": "json"
+  },
+  {
+   "name": "/schottky/material",
+   "summary": "Schottky Material",
+   "input": "json"
+  },
+  {
+   "name": "/schottky/compute",
+   "summary": "Schottky Compute",
+   "input": "json"
+  },
+  {
+   "name": "/schottky/rank",
+   "summary": "Schottky Rank",
+   "input": "json"
+  },
+  {
+   "name": "/bandoffset/material",
+   "summary": "Bandoffset Material",
+   "input": "json"
+  },
+  {
+   "name": "/bandoffset/compute",
+   "summary": "Bandoffset Compute",
+   "input": "json"
+  },
+  {
+   "name": "/solid_electrolyte/screen",
+   "summary": "Solid Electrolyte Screen",
+   "input": "json"
+  },
+  {
+   "name": "/3dprint/analyze",
+   "summary": "Printer3D Analyze",
+   "input": "json"
+  },
+  {
+   "name": "/3dprint/send",
+   "summary": "Printer3D Send",
+   "input": "json"
+  },
+  {
+   "name": "/3dprint/agent/update",
+   "summary": "Printer3D Agent Update",
+   "input": "json"
+  },
+  {
+   "name": "/sdl/build",
+   "summary": "Sdl Build",
+   "input": "json"
+  },
+  {
+   "name": "/sdl/send",
+   "summary": "Sdl Send",
+   "input": "json"
+  }
+ ],
+ "validate": [
+  {
+   "name": "/negf_validate/compare",
+   "summary": "Negf Validate Compare",
+   "input": "json"
+  },
+  {
+   "name": "/ai_detector/scan",
+   "summary": "Ai Detector Scan",
+   "input": "file"
+  },
+  {
+   "name": "/hallucination/check_stream",
+   "summary": "Hallucination Check Stream",
+   "input": "file"
+  }
+ ]
+}

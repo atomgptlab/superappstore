@@ -1,0 +1,14 @@
+{
+ "agapi_version": "2026.3.2",
+ "agapi_path": "<site-packages>/agapi",
+ "agapi_git": "661a6de",
+ "api_base": "https://atomgpt.org",
+ "model": "gemma-4-26b",
+ "temperature": 0.1,
+ "max_iterations": 15,
+ "dispatch": "full",
+ "llm_base": "http://localhost:8889/v1",
+ "pace_s": 0.3,
+ "n_schema_tools": 29,
+ "started": "2026-12-13T21:14:48+00:00"
+}
