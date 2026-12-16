@@ -26,22 +26,22 @@ plt.rcParams.update(
 INK = "#1b2430"
 MUTE = "#5b6672"
 CATS = {
-    # visible app cards in the public catalogue (115 total)
-    "Explore": ("#2f6fb3", 33),  # blue
-    "Build": ("#2e9e8f", 16),  # teal
-    "Predict": ("#7a55b5", 34),  # purple
+    # visible app cards in the public catalogue (135, live 15 Dec 2026)
+    "Explore": ("#2f6fb3", 40),  # blue
+    "Build": ("#2e9e8f", 18),  # teal
+    "Predict": ("#7a55b5", 39),  # purple
     "Characterize": ("#c8863a", 13),  # amber
-    "Apply": ("#c0504d", 17),  # red
-    "Validate": ("#5a7d3a", 2),  # green
+    "Apply": ("#c0504d", 21),  # red
+    "Validate": ("#5a7d3a", 4),  # green
 }
-# MCP-listed operations per category tool (250 total)
+# MCP-listed operations per category tool (294, live 15 Dec 2026)
 MCP_OPS = {
-    "Explore": 55,
-    "Build": 54,
-    "Predict": 71,
-    "Characterize": 34,
-    "Apply": 34,
-    "Validate": 2,
+    "Explore": 72,
+    "Build": 51,
+    "Predict": 87,
+    "Characterize": 36,
+    "Apply": 45,
+    "Validate": 3,
 }
 
 
@@ -200,7 +200,7 @@ def figure1():
     ax.text(
         6.15,
         4.24,
-        "250 MCP-listed endpoint operations",
+        "294 MCP-listed endpoint operations",
         ha="left",
         fontsize=7.8,
         color=MUTE,
@@ -211,7 +211,7 @@ def figure1():
     ax.text(
         6,
         3.82,
-        "The Super App Store: 115 app cards in 6 stages"
+        "The Super App Store: 135 app cards in 6 stages"
         " of discovery (hosted service)",
         ha="center",
         fontsize=10.5,
@@ -224,7 +224,7 @@ def figure1():
         "Predict": "ALIGNN · force fields · NEB\ntight-binding · quantum",
         "Characterize": "XRD · Raman · STEM\nneutron · SAXS · thermal",
         "Apply": "batteries · solar · catalysis\nsuperconductors · H₂ storage",
-        "Validate": "reference checker\nAI-text detector",
+        "Validate": "reference & hallucination\ncheckers · AI-text detector",
     }
     cw2 = 1.83
     gap2 = 0.10

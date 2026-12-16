@@ -1,0 +1,677 @@
+[
+[
+"JARVIS_DFT+COD",
+"/jdft",
+"explore"
+],
+[
+"JARVIS-FF",
+"/ff",
+"explore"
+],
+[
+"AtomGPTLab JARVIS-Leaderboard",
+"/leaderboard",
+"explore"
+],
+[
+"JARVIS UI",
+"/jarvis_ui",
+"explore"
+],
+[
+"MCP · AGAPI Connect",
+"/connect",
+"explore"
+],
+[
+"Electronic DOS",
+"/electronic_dos",
+"explore"
+],
+[
+"Phonon DOS",
+"/phonon_dos",
+"explore"
+],
+[
+"Dielectric Function",
+"/dielectric_function",
+"explore"
+],
+[
+"MGN Stress Surrogate",
+"/mgn",
+"predict"
+],
+[
+"Convergence Predictor",
+"/convergence",
+"predict"
+],
+[
+"Perovskite Builder",
+"/perovskite",
+"build"
+],
+[
+"AQCE Explorer",
+"/aqce",
+"explore"
+],
+[
+"Elastic Tensor",
+"/elastic_tensor",
+"explore"
+],
+[
+"Auxetic Materials",
+"/auxetic",
+"explore"
+],
+[
+"Ductility Explorer",
+"/ductile",
+"explore"
+],
+[
+"Thermoelectric",
+"/thermoelectric",
+"explore"
+],
+[
+"EFG Tensor",
+"/efg",
+"explore"
+],
+[
+"Piezoelectric Tensor",
+"/piezoelectric",
+"explore"
+],
+[
+"IR Intensity",
+"/ir",
+"explore"
+],
+[
+"Born Effective Charges",
+"/bec",
+"explore"
+],
+[
+"Reststrahlen & Polaron",
+"/reststrahlen",
+"explore"
+],
+[
+"Phonon Mode Symmetry",
+"/modes",
+"explore"
+],
+[
+"Electro-Optic Tensor",
+"/electrooptic",
+"explore"
+],
+[
+"Polarised Raman",
+"/raman_pol",
+"explore"
+],
+[
+"Thermal Displacements",
+"/adp",
+"explore"
+],
+[
+"Spectra Cross-Check",
+"/spectra",
+"explore"
+],
+[
+"Polaron Coupling",
+"/polaron",
+"explore"
+],
+[
+"Vacancy Explorer",
+"/vacancy",
+"explore"
+],
+[
+"Surface Explorer",
+"/surface",
+"explore"
+],
+[
+"2D Materials",
+"/twod",
+"explore"
+],
+[
+"Polymer Explorer",
+"/polymer",
+"explore"
+],
+[
+"OMIM Disease DB",
+"/omim",
+"explore"
+],
+[
+"MolExplorer",
+"/mol_explorer",
+"explore"
+],
+[
+"Convex Hull",
+"/convexhull",
+"explore"
+],
+[
+"SDSS Astronomy",
+"/sdss",
+"explore"
+],
+[
+"Periodic Table",
+"/periodic_table",
+"explore"
+],
+[
+"OPTIMADE Explorer",
+"/optimade_explorer",
+"explore"
+],
+[
+"Quantum Computation",
+"/quantum",
+"predict"
+],
+[
+"Reaction Network",
+"/reaction_network",
+"explore"
+],
+[
+"HEA Explorer",
+"/hea",
+"explore"
+],
+[
+"Structure Visualizer",
+"/structure_visualizer",
+"build"
+],
+[
+"Heterostructure Builder",
+"/heterostructure",
+"build"
+],
+[
+"Grain Boundary Generator",
+"/grain_boundary",
+"build"
+],
+[
+"Amorphous Maker",
+"/amorphous",
+"build"
+],
+[
+"Alloy Structure Generator",
+"/alloy_generator",
+"build"
+],
+[
+"MOFMaker",
+"/mofmaker",
+"build"
+],
+[
+"Magnon Band Structure",
+"/magnon",
+"predict"
+],
+[
+"DMI Symmetry Analyzer",
+"/dmi",
+"predict"
+],
+[
+"TB + DMFT",
+"/tbdmft",
+"predict"
+],
+[
+"Second-Harmonic Generation",
+"/shg",
+"predict"
+],
+[
+"Tight-Binding QMC",
+"/tbqmc",
+"predict"
+],
+[
+"Quasicrystal Generator",
+"/quasicrystal",
+"build"
+],
+[
+"Alloy Phase Diagram (CE+MC)",
+"/phasediagram",
+"predict"
+],
+[
+"Eutectic / Liquidus",
+"/eutectic",
+"predict"
+],
+[
+"Dislocation Builder",
+"/dislocation",
+"build"
+],
+[
+"Polycrystal Builder",
+"/polycrystal",
+"build"
+],
+[
+"Nanoparticle · Wulff",
+"/nanoparticle",
+"build"
+],
+[
+"Nanostructure Builder",
+"/nanostructure",
+"build"
+],
+[
+"Adsorbate Placement",
+"/adsorbate",
+"build"
+],
+[
+"Moiré / Twisted Bilayer",
+"/moire",
+"build"
+],
+[
+"Polymer Builder",
+"/polymer_builder",
+"build"
+],
+[
+"ALIGNN Predictor & FF Dynamics",
+"/alignn",
+"predict"
+],
+[
+"SlaKoNet Bands",
+"/slakonet",
+"predict"
+],
+[
+"Magnetic Structure",
+"/magnetic",
+"predict"
+],
+[
+"SOC & Spillage",
+"/soc",
+"predict"
+],
+[
+"Berry Curvature & AHC",
+"/berry",
+"predict"
+],
+[
+"NEGF 2D Transport",
+"/negf-2d",
+"predict"
+],
+[
+"Quantum Transport",
+"/transport",
+"predict"
+],
+[
+"Electron-Phonon Tc",
+"/eph",
+"predict"
+],
+[
+"Charged Defects",
+"/charged_defects",
+"predict"
+],
+[
+"NEB Diffusion Barrier",
+"/neb",
+"predict"
+],
+[
+"Debye · Grüneisen",
+"/debye",
+"predict"
+],
+[
+"Radiation Damage",
+"/raddamage",
+"predict"
+],
+[
+"Ferroelectric Hysteresis",
+"/ferroelectric",
+"predict"
+],
+[
+"QHA Thermal Expansion",
+"/qha",
+"predict"
+],
+[
+"Effective Mass",
+"/effmass",
+"predict"
+],
+[
+"Arrhenius Diffusivity",
+"/arrhenius",
+"predict"
+],
+[
+"Equation of State",
+"/eos",
+"predict"
+],
+[
+"Thermal Conductivity",
+"/thermalcond",
+"predict"
+],
+[
+"Refractive Index",
+"/refractive",
+"characterize"
+],
+[
+"Power Electronics (Baliga)",
+"/baliga",
+"apply"
+],
+[
+"Schottky Barrier",
+"/schottky",
+"apply"
+],
+[
+"Band Offsets",
+"/bandoffset",
+"apply"
+],
+[
+"Solid Electrolyte",
+"/solid_electrolyte",
+"apply"
+],
+[
+"XAS · XANES",
+"/xas",
+"predict"
+],
+[
+"Wannier Tight-Binding",
+"/wtb",
+"predict"
+],
+[
+"Protein Fold",
+"/protein_fold",
+"predict"
+],
+[
+"Ellingham Diagram",
+"/ellingham",
+"explore"
+],
+[
+"Pourbaix Diagram",
+"/pourbaix",
+"predict"
+],
+[
+"CALPHAD Diagrams",
+"/calphad",
+"predict"
+],
+[
+"Polymer Blend (Flory-Huggins)",
+"/polymer_blend",
+"predict"
+],
+[
+"Defect Chemistry (Kröger-Vink)",
+"/defect_chem",
+"predict"
+],
+[
+"Fermi Surface",
+"/fermisurf",
+"predict"
+],
+[
+"XRD Analyzer",
+"/xrd",
+"characterize"
+],
+[
+"XRF Analyzer",
+"/xrf",
+"characterize"
+],
+[
+"Protein Diffraction",
+"/protein_diffraction",
+"characterize"
+],
+[
+"Raman Matching",
+"/raman",
+"characterize"
+],
+[
+"STEM Image Analyzer",
+"/microscopy",
+"characterize"
+],
+[
+"Kikuchi Patterns",
+"/kikuchi",
+"characterize"
+],
+[
+"INS Simulator",
+"/ins",
+"characterize"
+],
+[
+"SAXS / SANS Simulator",
+"/sas",
+"characterize"
+],
+[
+"Surface Code Decoder",
+"/qec",
+"explore"
+],
+[
+"Quantum Fourier Transform",
+"/qft",
+"explore"
+],
+[
+"FFT Analyzer",
+"/fft",
+"explore"
+],
+[
+"UV-Vis Spectrum",
+"/uvvis",
+"characterize"
+],
+[
+"UV-Vis / Tauc Plot",
+"/tauc",
+"characterize"
+],
+[
+"BET Surface Area",
+"/bet",
+"characterize"
+],
+[
+"Nanoindentation Analyzer",
+"/nanoindent",
+"characterize"
+],
+[
+"SuperconGPT",
+"/supercon",
+"apply"
+],
+[
+"Solar Cell (SLME)",
+"/solar",
+"apply"
+],
+[
+"Battery Explorer",
+"/battery",
+"apply"
+],
+[
+"Chem Sourcing & Safety",
+"/chemshop",
+"apply"
+],
+[
+"2D Topological Materials",
+"/topo2d",
+"predict"
+],
+[
+"3D Topological Materials",
+"/topo3d",
+"predict"
+],
+[
+"Chip Design · RTL to PPA",
+"/chipdesign",
+"build"
+],
+[
+"CAD Studio",
+"/cad",
+"build"
+],
+[
+"TCAD Device Simulator",
+"/tcad",
+"predict"
+],
+[
+"COA Builder",
+"/coa",
+"apply"
+],
+[
+"Catalysis Screening",
+"/catalysis",
+"apply"
+],
+[
+"DAC / Refrigerant",
+"/dac",
+"apply"
+],
+[
+"Hardness Predictor",
+"/hardmat",
+"apply"
+],
+[
+"Melting Point",
+"/meltmat",
+"apply"
+],
+[
+"Photocatalysis Screener",
+"/photocat",
+"apply"
+],
+[
+"Hydrogen Storage",
+"/hstorage",
+"apply"
+],
+[
+"Transparent Conductor",
+"/tco",
+"apply"
+],
+[
+"Electride Screener",
+"/elf",
+"apply"
+],
+[
+"Scintillator Screener",
+"/scintillator",
+"apply"
+],
+[
+"Magnetocaloric −ΔS_M",
+"/mce",
+"apply"
+],
+[
+"Magnetocaloric Screener",
+"/magnetocaloric",
+"apply"
+],
+[
+"Dark Matter Detector",
+"/darkmatter",
+"apply"
+],
+[
+"Hallucination Detector",
+"/hallucination_detector",
+"validate"
+],
+[
+"Reference Checker",
+"/detector#ref",
+"validate"
+],
+[
+"AI Text Detector",
+"/detector#ai",
+"validate"
+],
+[
+"Score/h · LLM Benchmark Efficiency",
+"/scorehour",
+"validate"
+],
+[
+"Stacking Fault / γ-Surface",
+"/stacking_fault",
+"build"
+]
+]
