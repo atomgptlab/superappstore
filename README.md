@@ -3,8 +3,7 @@
 Scripts and data for the Perspective
 
 > K. Choudhary, *Domain Tools Make the Agent: Design Principles for Scientific
-> Tool Ecosystems from the AtomGPT.org Super App Store*, Digital Discovery
-> (under revision).
+> Tool Ecosystems from the AtomGPT.org Super App Store* (under review).
 
 This repository holds the code that draws the schematic figures. It also holds
 the code, task set and raw logs of the tool-selection benchmark reported in
