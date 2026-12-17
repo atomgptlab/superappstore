@@ -19,6 +19,7 @@ RERUN_DIR = "results/w03_rerun_2026-12-16"
 RERUN_MODELS = [
     ("gpt-oss-20b", RERUN_DIR + "/gptoss.scored.json"),
     ("Qwen4-35B-A3B", RERUN_DIR + "/qwen4.scored.json"),
+    ("DeepSeek-V4.1-Flash", "results/deepseek/runs.scored.json"),
 ]
 # column order used throughout the paper
 MODELS = [
@@ -26,7 +27,11 @@ MODELS = [
     ("Gemma-4-26B", "results/gemma4/runs.scored.json"),
     ("Qwen4-35B-A3B", "results/qwen4/runs.scored.json"),
     ("Claude Haiku 5.5", "results/haiku55/runs.scored.json"),
+    # run later, with agapi 806fcfb and the relaxation endpoints repaired
+    ("DeepSeek-V4.1-Flash", "results/deepseek/runs.scored.json"),
 ]
+# the four models run together with agapi 661a6de (Table S6)
+ORIG_MODELS = MODELS[:4]
 CAT_ORDER = [
     "Explore",
     "Predict",
@@ -170,7 +175,7 @@ def fig3_runs(w, tasks, scored):
     t = next(x for x in tasks if x["id"] == FIG3_TASK)
     runs = [
         (name, s)
-        for name, _ in MODELS
+        for name, _ in ORIG_MODELS
         for s in sorted(scored[name], key=lambda s: s["rep"])
         if s["task_id"] == FIG3_TASK
     ]
@@ -236,7 +241,11 @@ def fig3_rerun(w):
     runs = []
     for name, rel in RERUN_MODELS:
         S = json.load(open(os.path.join(HERE, rel)))
-        runs += [(name, s) for s in sorted(S, key=lambda s: s["rep"])]
+        runs += [
+            (name, s)
+            for s in sorted(S, key=lambda s: s["rep"])
+            if s["task_id"] == FIG3_TASK
+        ]
     n_ok = {
         name: sum(s["outcome"] == "success" for n, s in runs if n == name)
         for name, _ in RERUN_MODELS
@@ -258,21 +267,27 @@ def fig3_rerun(w):
         r"that the client raises instead of returning to the model "
         r"(Section~5). The relaxation endpoint used by "
         r"\texttt{alignn\_ff\_relax} still returned a server error at the "
-        r"time of the re-run; the benchmark accepts either relaxation tool."
+        r"time of the re-run; the benchmark accepts either relaxation tool. "
+        r"It was repaired before DeepSeek-V4.1-Flash was run through the "
+        r"whole benchmark with the corrected client, and all %s of its runs "
+        r"of task %s also completed the workflow."
         % (
             FIG3_TASK,
             NUM[n_runs["Qwen4-35B-A3B"]],
             "Qwen4-35B-A3B",
             NUM[n_runs["gpt-oss-20b"]],
             "gpt-oss-20b",
+            NUM[n_runs["DeepSeek-V4.1-Flash"]],
+            FIG3_TASK,
         )
     )
+    assert n_ok["DeepSeek-V4.1-Flash"] == n_runs["DeepSeek-V4.1-Flash"]
     assert n_ok["Qwen4-35B-A3B"] == n_runs["Qwen4-35B-A3B"]
     assert n_ok["gpt-oss-20b"] == 0
     w(r"{\scriptsize")
     w(r"\begin{longtable}{@{}p{2.0cm} c P{10.4cm} c P{2.6cm}@{}}")
     w(
-        r"\caption{Re-run of task %s after the AGAPI relaxation client fix. "
+        r"\caption{Runs of task %s after the AGAPI relaxation client fix. "
         r"Columns as in Table~\ref{tbl:si_fig3}.}"
         r"\label{tbl:si_fig3_rerun}\\" % FIG3_TASK
     )
@@ -399,7 +414,7 @@ def main():
         r"Sections~S1--S4 list the 42 tasks of the tool-selection benchmark "
         r"summarized in Table~\ref{tbl:toolsel} and Section~\ref{sec:bench}, "
         r"the acceptable tool sequences specified for each, and per-task "
-        r"results for the four models. Section~S5 summarizes representative "
+        r"results for the five models. Section~S5 summarizes representative "
         r"applications and their roles, and Section~S6 lists the recorded "
         r"benchmark runs of the workflow shown in Fig.~\ref{fig:workflow}. "
         r"Section~S7 summarizes the evaluation layers L1--L6 used in "
@@ -447,7 +462,16 @@ def main():
         r"two such runs occurred, both for Qwen4-35B-A3B. The open-weight "
         r"models were run at $T=0.1$. Claude Haiku 5.5 was called through "
         r"Anthropic's OpenAI-compatible API without a temperature, which "
-        r"the model does not accept; its 126 runs cost US\$0.93."
+        r"the model does not accept; its 126 runs cost US\$0.93. "
+        r"DeepSeek-V4.1-Flash, an open-weight model, was added later. It "
+        r"was served by an OpenAI-compatible engine split across two NVIDIA "
+        r"DGX Spark systems, with reasoning at the server default (on, "
+        r"high effort), and run at $T=0.1$ with agapi commit 806fcfb. That "
+        r"commit corrects the \texttt{alignn\_ff\_optimize} client "
+        r"(Section~S6), and the server-side relaxation endpoint had also "
+        r"been repaired by then, so the relaxation step that failed for "
+        r"the first four models could execute in its runs. No runs were "
+        r"lost to outages."
     )
     w("")
     w(
@@ -553,7 +577,7 @@ def main():
 
     # ---- Table S3: per task
     w(r"{\scriptsize")
-    w(r"\begin{longtable}{@{}l " + "c c p{2.4cm} " * len(MODELS) + "@{}}")
+    w(r"\begin{longtable}{@{}l " + "c c p{1.75cm} " * len(MODELS) + "@{}}")
     w(
         r"\caption{Per-task results (out of 3 runs): correct selection, "
         r"success, and the outcome of failed runs (sel.\ = selection or "
@@ -600,11 +624,13 @@ def main():
     w(r"\section{Execution errors by tool}")
     w(
         r"Table~\ref{tbl:si_err} counts executed calls that returned an "
-        r"error, by tool and model. The force-field optimization and "
-        r"molecular-dynamics endpoints, protein folding and DiffractGPT "
-        r"returned errors on valid input for every model at the time of "
-        r"testing; most other errors are rate limiting, which the model "
-        r"usually recovered from by retrying."
+        r"error, by tool and model. The molecular-dynamics endpoint, "
+        r"protein folding and DiffractGPT returned errors on valid input "
+        r"for every model. The force-field relaxation endpoints did so for "
+        r"the first four models; they had been repaired before the "
+        r"DeepSeek-V4.1-Flash runs, which used the corrected client. Most "
+        r"other errors are rate limiting, which the model usually recovered "
+        r"from by retrying."
     )
     errs = {n: defaultdict(Counter) for n, _ in MODELS}
     for name, _ in MODELS:
@@ -617,7 +643,7 @@ def main():
         key=lambda k: -sum(sum(errs[n][k].values()) for n in errs),
     )
     w(r"{\scriptsize")
-    w(r"\begin{longtable}{@{}l " + "p{3.0cm} " * len(MODELS) + "@{}}")
+    w(r"\begin{longtable}{@{}l " + "p{2.6cm} " * len(MODELS) + "@{}}")
     w(
         r"\caption{Executed calls returning an error, by tool, with cause "
         r"(arg = argument rejected, tool = endpoint error on input that "

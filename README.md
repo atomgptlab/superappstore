@@ -91,7 +91,10 @@ scripts/
     runs.*, run*.log             gpt-oss-20b (open weight)
     gemma4/, qwen4/              open-weight models
     haiku55/                     Claude Haiku 5.5 (commercial)
-    comparison.md                four-model summary
+    deepseek/, deepseek.run.log  DeepSeek-V4.1-Flash (open weight), run later
+                                 with agapi 806fcfb
+    w03_rerun_2026-12-16/        Fig. 3 task re-run after the client fix
+    comparison.md                five-model summary
     mcp_qwen4/                   MCP subset with Qwen4 (not in the paper)
     mcp_qwen4_viasite/           partial MCP run, LLM routed through the site
 ```
@@ -114,7 +117,8 @@ pip install -r requirements.txt
 ```
 
 The AGAPI benchmark uses the `agapi` client. The paper used develop@661a6de,
-version 2026.3.2. The MCP benchmark uses the official `mcp` Python client.
+version 2026.3.2, for the first four models, and develop@806fcfb (which fixes
+`alignn_ff_optimize`) for DeepSeek-V4.1-Flash and the Fig. 3 re-run. The MCP benchmark uses the official `mcp` Python client.
 
 ## Credentials
 
@@ -144,7 +148,14 @@ python run_toolsel_bench.py --model claude-haiku-5-5 --no-temperature \
     --llm-key-file ~/.config/anthropic/key \
     --out results/haiku55/runs.jsonl
 
-python compare_models.py         # writes results/comparison.md
+# a self-hosted OpenAI-compatible server (DeepSeek-V4.1-Flash)
+python run_toolsel_bench.py --model DeepSeek-V4.1-Flash-1214 \
+    --llm-base http://<host>:8888/v1 --workers 1 \
+    --out results/deepseek/runs.jsonl
+
+python compare_models.py results/runs.scored.json \
+    results/gemma4/runs.scored.json results/qwen4/runs.scored.json \
+    results/haiku55/runs.scored.json results/deepseek/runs.scored.json
 python make_si.py                # writes ../SI.tex
 
 # MCP subset
