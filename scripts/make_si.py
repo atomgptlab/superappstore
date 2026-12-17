@@ -14,6 +14,12 @@ OUT = os.path.join(HERE, "..", "SI.tex")
 ARCHIVE_DOI = "10.6084/m9.figshare.35310280"
 # the prompt shown in Fig. 3 of the paper
 FIG3_TASK = "W03"
+# W03 re-run after the AGAPI alignn_ff_optimize client fix (agapi 806fcfb)
+RERUN_DIR = "results/w03_rerun_2026-12-16"
+RERUN_MODELS = [
+    ("gpt-oss-20b", RERUN_DIR + "/gptoss.scored.json"),
+    ("Qwen4-35B-A3B", RERUN_DIR + "/qwen4.scored.json"),
+]
 # column order used throughout the paper
 MODELS = [
     ("gpt-oss-20b", "results/runs.scored.json"),
@@ -201,6 +207,74 @@ def fig3_runs(w, tasks, scored):
         r"Fig.~\ref{fig:workflow}. Repeated consecutive calls are shown "
         r"once with a count. Sel.\ = acceptable tool sequence.}"
         r"\label{tbl:si_fig3}\\" % FIG3_TASK
+    )
+    heads(
+        w,
+        r"\hline Model & Run & Tools called & Sel. & Outcome \\ \hline",
+    )
+    w(r"\hline \endfoot")
+    for name, s in runs:
+        w(
+            "%s & %d & %s & %s & %s \\\\"
+            % (
+                esc(name),
+                s["rep"] + 1,
+                compress(s["tools"]),
+                "yes" if s["seq_ok"] else "no",
+                esc(s["outcome"].replace("_", " ")),
+            )
+        )
+    w(r"\end{longtable}}")
+    fig3_rerun(w)
+
+
+NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
+
+
+def fig3_rerun(w):
+    """Re-run of the Fig. 3 prompt after the relaxation client fix."""
+    runs = []
+    for name, rel in RERUN_MODELS:
+        S = json.load(open(os.path.join(HERE, rel)))
+        runs += [(name, s) for s in sorted(S, key=lambda s: s["rep"])]
+    n_ok = {
+        name: sum(s["outcome"] == "success" for n, s in runs if n == name)
+        for name, _ in RERUN_MODELS
+    }
+    n_runs = {
+        name: sum(n == name for n, _ in runs) for name, _ in RERUN_MODELS
+    }
+    w(
+        r"The benchmark exposed a defect in the AGAPI client: "
+        r"\texttt{alignn\_ff\_optimize} sent form data to an endpoint that "
+        r"expects JSON and could not read the streamed result. After this "
+        r"was corrected (agapi commit 806fcfb), task %s was run again, three "
+        r"times each, with two of the open-weight models "
+        r"(Table~\ref{tbl:si_fig3_rerun}). All %s %s runs completed the "
+        r"workflow end to end: they selected a stable wide-gap oxide "
+        r"(MgO, Al$_2$O$_3$ or Ga$_2$O$_3$), relaxed it, and computed its "
+        r"band structure and XRD pattern. All %s %s runs ended at their "
+        r"first call, an argument error in \texttt{list\_jarvis\_columns} "
+        r"that the client raises instead of returning to the model "
+        r"(Section~5). The relaxation endpoint used by "
+        r"\texttt{alignn\_ff\_relax} still returned a server error at the "
+        r"time of the re-run; the benchmark accepts either relaxation tool."
+        % (
+            FIG3_TASK,
+            NUM[n_runs["Qwen4-35B-A3B"]],
+            "Qwen4-35B-A3B",
+            NUM[n_runs["gpt-oss-20b"]],
+            "gpt-oss-20b",
+        )
+    )
+    assert n_ok["Qwen4-35B-A3B"] == n_runs["Qwen4-35B-A3B"]
+    assert n_ok["gpt-oss-20b"] == 0
+    w(r"{\scriptsize")
+    w(r"\begin{longtable}{@{}p{2.0cm} c P{10.4cm} c P{2.6cm}@{}}")
+    w(
+        r"\caption{Re-run of task %s after the AGAPI relaxation client fix. "
+        r"Columns as in Table~\ref{tbl:si_fig3}.}"
+        r"\label{tbl:si_fig3_rerun}\\" % FIG3_TASK
     )
     heads(
         w,

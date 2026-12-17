@@ -1,0 +1,126 @@
+[
+ {
+  "task_id": "W03",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_property",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "slakonet_bandstructure",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 45.6
+ },
+ {
+  "task_id": "W03",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_property",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "slakonet_bandstructure",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 8,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 8
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 8,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 8,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 69.3
+ },
+ {
+  "task_id": "W03",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_property",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "slakonet_bandstructure",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 111.7
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "task_id": "W03",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 54.4
+ },
+ {
+  "task_id": "W03",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 6.9
+ },
+ {
+  "task_id": "W03",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 1.3
+ }
+]
