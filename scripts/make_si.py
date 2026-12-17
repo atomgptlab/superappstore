@@ -295,6 +295,84 @@ def fig3_rerun(w):
     w(r"\end{longtable}}")
 
 
+LAYERS = [
+    (
+        "L1",
+        "Tool fidelity",
+        "Does the tool return the correct value for a valid call?",
+        "Agent-reported values against JARVIS-DFT; band gaps against the "
+        "ALIGNN reference",
+    ),
+    (
+        "L2",
+        "Tool selection and arguments",
+        "Does the agent pick an appropriate tool and pass valid, correctly "
+        "unitized arguments?",
+        r"Tool-selection benchmark of this work (Table~\ref{tbl:toolsel}, "
+        r"Sections~S1--S4)",
+    ),
+    (
+        "L3",
+        "Execution success",
+        "Does the multi-step workflow complete, over repeated trials and "
+        "decoding temperatures?",
+        r"End-to-end success in Table~\ref{tbl:toolsel}; four AGAPI "
+        r"workflows run ten times each",
+    ),
+    (
+        "L4",
+        "Grounding",
+        "Are the reported numbers traceable to tool outputs, not invented?",
+        "Prompts scored for fabricated numerical values, with and without "
+        "tools",
+    ),
+    (
+        "L5",
+        "Scientific correctness",
+        "Is the final answer right against experiment or a higher-fidelity "
+        "reference?",
+        "Band gap, bulk modulus and dielectric constant against experiment",
+    ),
+    (
+        "L6",
+        "Error awareness",
+        "Does the agent detect inconsistent or out-of-domain inputs?",
+        "Prompts with deliberate inconsistencies",
+    ),
+]
+
+
+def eval_layers(w):
+    """Section S7: the evaluation layers used in the paper."""
+    w(r"\section{Evaluation layers}")
+    w(
+        r"Section~\ref{sec:bench} proposes evaluating an agent in layers, "
+        r"each measured separately, so that a failure can be traced to the "
+        r"tool, to the agent's use of the tool, or to the science. "
+        r"Table~\ref{tbl:si_layers} summarizes the layers; the measured "
+        r"results for each are collected in Table~\ref{tbl:bench}. The "
+        r"tool-selection benchmark of Sections~S1--S4 measures L2 directly "
+        r"and L3 through end-to-end success. Benchmarks that grade only the "
+        r"final result of a task combine L3 to L5 in a single pass or fail."
+    )
+    w(r"{\small")
+    w(r"\begin{longtable}{@{}p{0.6cm} P{3.0cm} P{6.2cm} P{6.2cm}@{}}")
+    w(
+        r"\caption{Evaluation layers for scientific agents (see "
+        r"Section~\ref{sec:bench}) and the evidence for AtomGPT.org listed "
+        r"in Table~\ref{tbl:bench}.}\label{tbl:si_layers}\\"
+    )
+    heads(
+        w,
+        r"\hline Layer & Name & Question & Evidence for AtomGPT.org \\ "
+        r"\hline",
+    )
+    w(r"\hline \endfoot")
+    for lay, name, q, ev in LAYERS:
+        w("%s & %s & %s & %s \\\\" % (lay, name, q, ev))
+    w(r"\end{longtable}}")
+
+
 def load_scored():
     res = {}
     for name, rel in MODELS:
@@ -324,6 +402,8 @@ def main():
         r"results for the four models. Section~S5 summarizes representative "
         r"applications and their roles, and Section~S6 lists the recorded "
         r"benchmark runs of the workflow shown in Fig.~\ref{fig:workflow}. "
+        r"Section~S7 summarizes the evaluation layers L1--L6 used in "
+        r"Section~\ref{sec:bench}. "
         r"Task definitions, the runner, the scoring script, this table "
         r"generator and the raw per-call logs are archived on figshare "
         r"(\href{https://doi.org/%s}{doi:%s})." % (ARCHIVE_DOI, ARCHIVE_DOI)
@@ -566,6 +646,7 @@ def main():
     w(r"\input{SI_apps}")  # hand-written: Section S5, Table S5
     w("")
     fig3_runs(w, tasks, scored)
+    eval_layers(w)
     w("}")  # end color
     open(OUT, "w").write("\n".join(L) + "\n")
     print("wrote", os.path.normpath(OUT))
