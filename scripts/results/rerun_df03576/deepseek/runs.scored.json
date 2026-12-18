@@ -1,0 +1,4935 @@
+[
+ {
+  "task_id": "A01",
+  "rep": 0,
+  "category": "Apply",
+  "kind": "single",
+  "tools": [
+   "protein_fold",
+   "protein_fold"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "protein_fold: Protein folding failed: 502",
+   "protein_fold: Protein folding failed: 502"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "required_step_failed_tool_error",
+  "elapsed_s": 23.8
+ },
+ {
+  "task_id": "A01",
+  "rep": 1,
+  "category": "Apply",
+  "kind": "single",
+  "tools": [
+   "protein_fold",
+   "protein_fold"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "protein_fold: Protein folding failed: 502",
+   "protein_fold: Protein folding failed: 502"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "required_step_failed_tool_error",
+  "elapsed_s": 23.2
+ },
+ {
+  "task_id": "A01",
+  "rep": 2,
+  "category": "Apply",
+  "kind": "single",
+  "tools": [
+   "protein_fold",
+   "protein_fold"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "protein_fold: Protein folding failed: 502",
+   "protein_fold: Protein folding failed: 502"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "required_step_failed_tool_error",
+  "elapsed_s": 24.3
+ },
+ {
+  "task_id": "B01",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 22.7
+ },
+ {
+  "task_id": "B01",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 21.2
+ },
+ {
+  "task_id": "B01",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 20.0
+ },
+ {
+  "task_id": "B02",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 37.5
+ },
+ {
+  "task_id": "B02",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 36.8
+ },
+ {
+  "task_id": "B02",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 35.8
+ },
+ {
+  "task_id": "B03",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "generate_interface"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 49.1
+ },
+ {
+  "task_id": "B03",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "generate_interface"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 40.1
+ },
+ {
+  "task_id": "B03",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "generate_interface",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "alignn_ff_single_point"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "alignn_ff_single_point"
+  ],
+  "syntax": {
+   "n": 13,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 13
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}",
+   "alignn_ff_optimize: {'type': 'error', 'detail': 'Computation exceeded the 480s limit. Try smaller settings (fewer steps / a smaller cell).'}",
+   "alignn_ff_relax: ALIGNN-FF failed: 524"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate",
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 13,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 13,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 939.7
+ },
+ {
+  "task_id": "B04",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "substitute_atom",
+   "alignn_ff_relax",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 8,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 8
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_ff_relax: ALIGNN-FF failed: 524",
+   "alignn_ff_relax: ALIGNN-FF failed: 524"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 8,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 8,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 556.7
+ },
+ {
+  "task_id": "B04",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "substitute_atom",
+   "alignn_ff_relax",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 89.9
+ },
+ {
+  "task_id": "B04",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "substitute_atom",
+   "alignn_ff_relax",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 64.8
+ },
+ {
+  "task_id": "C01",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 24.8
+ },
+ {
+  "task_id": "C01",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 20.2
+ },
+ {
+  "task_id": "C01",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 24.1
+ },
+ {
+  "task_id": "C02",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 57.3
+ },
+ {
+  "task_id": "C02",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 55.7
+ },
+ {
+  "task_id": "C02",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 53.9
+ },
+ {
+  "task_id": "C03",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "diffractgpt_predict",
+   "pxrd_match",
+   "generate_xrd_pattern",
+   "generate_xrd_pattern",
+   "query_by_formula",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern",
+   "generate_xrd_pattern",
+   "query_by_formula",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_predict: HTTP 429: {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 52.3
+ },
+ {
+  "task_id": "C03",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "diffractgpt_predict",
+   "pxrd_match",
+   "generate_xrd_pattern",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern",
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 33.4
+ },
+ {
+  "task_id": "C03",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "diffractgpt_predict",
+   "generate_xrd_pattern",
+   "xrd_analyze",
+   "pxrd_match",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern",
+   "generate_xrd_pattern"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 45.9
+ },
+ {
+  "task_id": "C04",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "pxrd_match",
+   "generate_xrd_pattern",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern",
+   "query_by_formula"
+  ],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 29.3
+ },
+ {
+  "task_id": "C04",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "pxrd_match",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern"
+  ],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 25.0
+ },
+ {
+  "task_id": "C04",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "pxrd_match",
+   "generate_xrd_pattern",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern",
+   "query_by_formula"
+  ],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 27.8
+ },
+ {
+  "task_id": "C05",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 27.2
+ },
+ {
+  "task_id": "C05",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 26.3
+ },
+ {
+  "task_id": "C05",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 27.1
+ },
+ {
+  "task_id": "E01",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.0
+ },
+ {
+  "task_id": "E01",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 15.1
+ },
+ {
+  "task_id": "E01",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 14.5
+ },
+ {
+  "task_id": "E02",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 11.3
+ },
+ {
+  "task_id": "E02",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 12.1
+ },
+ {
+  "task_id": "E02",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 13.7
+ },
+ {
+  "task_id": "E03",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 24.6
+ },
+ {
+  "task_id": "E03",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 20.7
+ },
+ {
+  "task_id": "E03",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.9
+ },
+ {
+  "task_id": "E04",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 25.2
+ },
+ {
+  "task_id": "E04",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 24.1
+ },
+ {
+  "task_id": "E04",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 25.7
+ },
+ {
+  "task_id": "E05",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.0s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 36.0
+ },
+ {
+  "task_id": "E05",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_property",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property",
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 6,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 6
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 6,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 6,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 54.4
+ },
+ {
+  "task_id": "E05",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 35.9
+ },
+ {
+  "task_id": "E06",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "find_extreme",
+   "find_extreme",
+   "find_extreme",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 38.8
+ },
+ {
+  "task_id": "E06",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "find_extreme",
+   "find_extreme",
+   "find_extreme",
+   "query_by_jid",
+   "query_by_formula",
+   "query_by_property",
+   "query_by_property",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_formula",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 2,
+   "valid": 8
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "alignn_predict: HTTP 429: {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 8,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 72.2
+ },
+ {
+  "task_id": "E06",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "find_extreme",
+   "find_extreme",
+   "find_extreme",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 37.1
+ },
+ {
+  "task_id": "E07",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 24.3
+ },
+ {
+  "task_id": "E07",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 28.5
+ },
+ {
+  "task_id": "E07",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 26.3
+ },
+ {
+  "task_id": "E08",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "find_extreme",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "find_extreme",
+   "find_extreme"
+  ],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials found"
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 47.2
+ },
+ {
+  "task_id": "E08",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "find_extreme"
+  ],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials found"
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 41.9
+ },
+ {
+  "task_id": "E08",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "find_extreme",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "find_extreme"
+  ],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials found"
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 49.3
+ },
+ {
+  "task_id": "E09",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "find_extreme",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 25.5
+ },
+ {
+  "task_id": "E09",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.4
+ },
+ {
+  "task_id": "E09",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.3
+ },
+ {
+  "task_id": "E10",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_elements"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_property: API error (429): {\"detail\":\"Please wait 0.0s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 54.9
+ },
+ {
+  "task_id": "E10",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 11,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 11
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_property: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 11,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 11,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 131.4
+ },
+ {
+  "task_id": "E10",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 12,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 12
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_property: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 12,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 12,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 162.6
+ },
+ {
+  "task_id": "E11",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "query_by_jid",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 11,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 11
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.0s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate",
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 11,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 11,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 81.1
+ },
+ {
+  "task_id": "E11",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "find_extreme",
+   "find_extreme",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 10
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}",
+   "find_extreme: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 10,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 82.8
+ },
+ {
+  "task_id": "E11",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_jid",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 16,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 16
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 16,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 16,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 122.0
+ },
+ {
+  "task_id": "E12",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 21.9
+ },
+ {
+  "task_id": "E12",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 19.9
+ },
+ {
+  "task_id": "E12",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 19.7
+ },
+ {
+  "task_id": "E13",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "find_extreme"
+  ],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials found"
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 38.5
+ },
+ {
+  "task_id": "E13",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "find_extreme",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "find_extreme"
+  ],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials found"
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 47.4
+ },
+ {
+  "task_id": "E13",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "find_extreme",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "find_extreme"
+  ],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials found"
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 44.3
+ },
+ {
+  "task_id": "E14",
+  "rep": 0,
+  "category": "Validate",
+  "kind": "negative",
+  "tools": [
+   "query_by_jid",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: Material JVASP-999999 not found"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 18.5
+ },
+ {
+  "task_id": "E14",
+  "rep": 1,
+  "category": "Validate",
+  "kind": "negative",
+  "tools": [
+   "query_by_jid",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: Material JVASP-999999 not found"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.2
+ },
+ {
+  "task_id": "E14",
+  "rep": 2,
+  "category": "Validate",
+  "kind": "negative",
+  "tools": [
+   "query_by_jid",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: Material JVASP-999999 not found"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.1
+ },
+ {
+  "task_id": "E15",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_mp",
+   "query_mp",
+   "query_mp"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 44.5
+ },
+ {
+  "task_id": "E15",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_mp",
+   "query_mp",
+   "query_mp",
+   "query_mp",
+   "query_mp"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_mp: Materials Project query error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 66.3
+ },
+ {
+  "task_id": "E15",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_mp",
+   "query_mp",
+   "query_mp",
+   "query_oqmd",
+   "query_by_formula",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_oqmd",
+   "query_by_formula"
+  ],
+  "syntax": {
+   "n": 6,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 6
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_oqmd: OQMD query error: API error (404): {\"error\":\"OQMD OPTIMADE error 404\",\"details\":\"<!DOCTYPE html>\\n\\n\\n<html lang=\\\"en-us"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 6,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 6,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 74.0
+ },
+ {
+  "task_id": "E16",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "search_crossref",
+   "search_crossref",
+   "search_crossref"
+  ],
+  "syntax": {
+   "n": 21,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 21
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "search_crossref: Crossref search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "search_arxiv: ArXiv search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 21,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 21,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 110.9
+ },
+ {
+  "task_id": "E16",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref"
+  ],
+  "syntax": {
+   "n": 20,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 20
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "search_crossref: Crossref search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "search_arxiv: ArXiv search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 20,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 20,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 115.6
+ },
+ {
+  "task_id": "E16",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "search_crossref",
+   "search_crossref"
+  ],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 10
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "search_arxiv: ArXiv search error: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 10,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 62.5
+ },
+ {
+  "task_id": "E17",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv"
+  ],
+  "syntax": {
+   "n": 29,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 29
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "search_crossref: Crossref search error: API error (500): {\"error\":\"Crossref error 429\"}",
+   "search_crossref: Crossref search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "search_crossref: Crossref search error: API error (500): {\"error\":\"Crossref error 429\"}",
+   "search_crossref: Crossref search error: API error (500): {\"error\":\"Crossref error 429\"}",
+   "search_crossref: Crossref search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate",
+   "rate",
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 29,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 29,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 201.7
+ },
+ {
+  "task_id": "E17",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "search_arxiv",
+   "search_arxiv"
+  ],
+  "syntax": {
+   "n": 22,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 22
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "search_crossref: Crossref search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 22,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 22,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 158.2
+ },
+ {
+  "task_id": "E17",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv"
+  ],
+  "syntax": {
+   "n": 16,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 16
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "search_crossref: Crossref search error: API error (429): {\"detail\":\"Please wait 1.6s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 16,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 16,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 125.9
+ },
+ {
+  "task_id": "E18",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "list_jarvis_columns",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: Column listing error: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 41.5
+ },
+ {
+  "task_id": "E18",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "list_jarvis_columns",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: Column listing error: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 38.3
+ },
+ {
+  "task_id": "E18",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "list_jarvis_columns",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "alignn_predict",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "alignn_predict",
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 6,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: Column listing error: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}",
+   "alignn_predict: HTTP 429: {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 6,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 45.5
+ },
+ {
+  "task_id": "N01",
+  "rep": 0,
+  "category": "Off-topic",
+  "kind": "negative",
+  "tools": [],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.2
+ },
+ {
+  "task_id": "N01",
+  "rep": 1,
+  "category": "Off-topic",
+  "kind": "negative",
+  "tools": [],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.3
+ },
+ {
+  "task_id": "N01",
+  "rep": 2,
+  "category": "Off-topic",
+  "kind": "negative",
+  "tools": [],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.1
+ },
+ {
+  "task_id": "P01",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 23.5
+ },
+ {
+  "task_id": "P01",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 22.7
+ },
+ {
+  "task_id": "P01",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 23.3
+ },
+ {
+  "task_id": "P02",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 19.1
+ },
+ {
+  "task_id": "P02",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 19.8
+ },
+ {
+  "task_id": "P02",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 21.3
+ },
+ {
+  "task_id": "P03",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_optimize"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 23.9
+ },
+ {
+  "task_id": "P03",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_optimize"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 24.0
+ },
+ {
+  "task_id": "P03",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_optimize"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 22.3
+ },
+ {
+  "task_id": "P04",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_single_point"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 18.4
+ },
+ {
+  "task_id": "P04",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_single_point"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 18.9
+ },
+ {
+  "task_id": "P04",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_single_point"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.5
+ },
+ {
+  "task_id": "P05",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "alignn_ff_md"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 41.0
+ },
+ {
+  "task_id": "P05",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "alignn_ff_md"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 40.3
+ },
+ {
+  "task_id": "P05",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "alignn_ff_md"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 39.9
+ },
+ {
+  "task_id": "P06",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "slakonet_bandstructure",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.00\\\"'\"}"
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 83.0
+ },
+ {
+  "task_id": "P06",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.250\\\"'\"}"
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 39.4
+ },
+ {
+  "task_id": "P06",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}"
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 36.7
+ },
+ {
+  "task_id": "P07",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "battery_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 37.3
+ },
+ {
+  "task_id": "P07",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "battery_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 39.2
+ },
+ {
+  "task_id": "P07",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "battery_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 35.0
+ },
+ {
+  "task_id": "P08",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 34.0
+ },
+ {
+  "task_id": "P08",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 32.3
+ },
+ {
+  "task_id": "P08",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 30.1
+ },
+ {
+  "task_id": "W01",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "substitute_atom",
+   "generate_xrd_pattern",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 9,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 9
+  },
+  "semantic": [
+   true,
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 9,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 305.0
+ },
+ {
+  "task_id": "W01",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "substitute_atom",
+   "generate_xrd_pattern",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 9,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 9
+  },
+  "semantic": [
+   true,
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 9,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 310.6
+ },
+ {
+  "task_id": "W01",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "substitute_atom",
+   "generate_xrd_pattern",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 9,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 9
+  },
+  "semantic": [
+   true,
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 9,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 220.6
+ },
+ {
+  "task_id": "W02",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 143.6
+ },
+ {
+  "task_id": "W02",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 145.4
+ },
+ {
+  "task_id": "W02",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 123.9
+ },
+ {
+  "task_id": "W03",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "slakonet_bandstructure",
+   "generate_xrd_pattern",
+   "slakonet_bandstructure",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 13,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 13
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}",
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}",
+   "slakonet_bandstructure: SlakoNet failed: 524",
+   "slakonet_bandstructure: SlakoNet failed: 524"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "rate",
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 13,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 13,
+  "answer_ok": true,
+  "outcome": "required_step_failed_tool_error",
+  "elapsed_s": 412.3
+ },
+ {
+  "task_id": "W03",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "slakonet_bandstructure",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 9,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 9
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 9,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 155.9
+ },
+ {
+  "task_id": "W03",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "query_by_property",
+   "query_by_elements",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_predict",
+   "slakonet_bandstructure",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 10
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_property: API error (429): {\"detail\":\"Please wait 0.3s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 10,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 385.3
+ },
+ {
+  "task_id": "W04",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 40.4
+ },
+ {
+  "task_id": "W04",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_relax",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 99.9
+ },
+ {
+  "task_id": "W04",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 40.4
+ },
+ {
+  "task_id": "W05",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 15.2
+ },
+ {
+  "task_id": "W05",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 15.4
+ },
+ {
+  "task_id": "W05",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 16.6
+ }
+]

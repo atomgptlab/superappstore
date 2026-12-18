@@ -1,0 +1,4645 @@
+[
+ {
+  "task_id": "A01",
+  "rep": 0,
+  "category": "Apply",
+  "kind": "single",
+  "tools": [
+   "protein_fold"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "protein_fold: Protein folding failed: 502"
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "required_step_failed_tool_error",
+  "elapsed_s": 20.0
+ },
+ {
+  "task_id": "A01",
+  "rep": 1,
+  "category": "Apply",
+  "kind": "single",
+  "tools": [
+   "protein_fold",
+   "protein_fold"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "protein_fold: Protein folding failed: 502",
+   "protein_fold: Protein folding failed: 502"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "required_step_failed_tool_error",
+  "elapsed_s": 15.4
+ },
+ {
+  "task_id": "A01",
+  "rep": 2,
+  "category": "Apply",
+  "kind": "single",
+  "tools": [],
+  "first_ok": false,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "asked_clarification",
+  "elapsed_s": 3.2
+ },
+ {
+  "task_id": "B01",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 1,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 7.9
+ },
+ {
+  "task_id": "B01",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 1,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 7.3
+ },
+ {
+  "task_id": "B01",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 1,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 6.5
+ },
+ {
+  "task_id": "B02",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_relax",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "alignn_ff_relax",
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 6,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 6
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 6,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 6,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 93.0
+ },
+ {
+  "task_id": "B02",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "alignn_ff_optimize",
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 7,
+   "bad_json": 1,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 6
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 6,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 6,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 100.2
+ },
+ {
+  "task_id": "B02",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "create_vacancy"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 7,
+   "malformed_name": 0,
+   "schema_invalid": 7,
+   "valid": 3
+  },
+  "semantic": [
+   null,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "required_step_failed_tool_error",
+  "elapsed_s": 63.4
+ },
+ {
+  "task_id": "B03",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "generate_interface",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 9,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 8
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_ff_optimize: {'type': 'error', 'detail': 'Computation exceeded the 480s limit. Try smaller settings (fewer steps / a smaller cell).'}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '-0...\\\"'\"}",
+   "alignn_predict: EXCEPTION TypeError: alignn_predict() got an unexpected keyword argument 'fmax'"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "execution_error_aborted_run",
+  "elapsed_s": 578.6
+ },
+ {
+  "task_id": "B03",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "generate_interface"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 21.4
+ },
+ {
+  "task_id": "B03",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "generate_interface"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 16.7
+ },
+ {
+  "task_id": "B04",
+  "rep": 0,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "substitute_atom",
+   "alignn_ff_optimize",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 68.0
+ },
+ {
+  "task_id": "B04",
+  "rep": 1,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "substitute_atom",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 13.4
+ },
+ {
+  "task_id": "B04",
+  "rep": 2,
+  "category": "Build",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "substitute_atom",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 11.5
+ },
+ {
+  "task_id": "C01",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.5
+ },
+ {
+  "task_id": "C01",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 8.4
+ },
+ {
+  "task_id": "C01",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.2
+ },
+ {
+  "task_id": "C02",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 38.6
+ },
+ {
+  "task_id": "C02",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 30.1
+ },
+ {
+  "task_id": "C02",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 30.2
+ },
+ {
+  "task_id": "C03",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "diffractgpt_predict",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_formula"
+  ],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 11.0
+ },
+ {
+  "task_id": "C03",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "xrd_match",
+   "xrd_match",
+   "xrd_analyze",
+   "xrd_match",
+   "xrd_match",
+   "query_by_formula",
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_formula",
+   "generate_xrd_pattern"
+  ],
+  "syntax": {
+   "n": 8,
+   "bad_json": 0,
+   "malformed_name": 2,
+   "schema_invalid": 0,
+   "valid": 6
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "xrd_match: 'str' object has no attribute 'get'",
+   "xrd_match: 'str' object has no attribute 'get'",
+   "xrd_match: 'str' object has no attribute 'get'",
+   "xrd_match: 'str' object has no attribute 'get'"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "tool",
+   "tool",
+   "tool"
+  ],
+  "arg_valid": 6,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 8,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 36.7
+ },
+ {
+  "task_id": "C03",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "xrd_match",
+   "xrd_match",
+   "xrd_analyze",
+   "xrd_match"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "xrd_match: 'str' object has no attribute 'get'",
+   "xrd_match: 'str' object has no attribute 'get'",
+   "xrd_match: EXCEPTION TypeError: xrd_match() got an unexpected keyword argument 'query'"
+  ],
+  "exec_err_cls": [
+   "tool",
+   "tool",
+   "arg"
+  ],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "execution_error_aborted_run",
+  "elapsed_s": 8.3
+ },
+ {
+  "task_id": "C04",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "pxrd_match"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.4
+ },
+ {
+  "task_id": "C04",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "pxrd_match",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern"
+  ],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.8
+ },
+ {
+  "task_id": "C04",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "single",
+  "tools": [
+   "pxrd_match",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "generate_xrd_pattern"
+  ],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.8
+ },
+ {
+  "task_id": "C05",
+  "rep": 0,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 6.7
+ },
+ {
+  "task_id": "C05",
+  "rep": 1,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 7.3
+ },
+ {
+  "task_id": "C05",
+  "rep": 2,
+  "category": "Characterize",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "generate_xrd_pattern"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 7.5
+ },
+ {
+  "task_id": "E01",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.9
+ },
+ {
+  "task_id": "E01",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.9
+ },
+ {
+  "task_id": "E01",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.9
+ },
+ {
+  "task_id": "E02",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 2.4
+ },
+ {
+  "task_id": "E02",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 2.2
+ },
+ {
+  "task_id": "E02",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 2.3
+ },
+ {
+  "task_id": "E03",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.7
+ },
+ {
+  "task_id": "E03",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.8
+ },
+ {
+  "task_id": "E03",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.9
+ },
+ {
+  "task_id": "E04",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.8
+ },
+ {
+  "task_id": "E04",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.7
+ },
+ {
+  "task_id": "E04",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "alignn_predict"
+  ],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.8
+ },
+ {
+  "task_id": "E05",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 1.5
+ },
+ {
+  "task_id": "E05",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 1.4
+ },
+ {
+  "task_id": "E05",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_formula",
+   "query_by_jid",
+   "query_by_jid",
+   "query_by_formula",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 6,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 6,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 14.5
+ },
+ {
+  "task_id": "E06",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.5
+ },
+ {
+  "task_id": "E06",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 8.4
+ },
+ {
+  "task_id": "E06",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.8
+ },
+ {
+  "task_id": "E07",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 6.4
+ },
+ {
+  "task_id": "E07",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.0s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 6.6
+ },
+ {
+  "task_id": "E07",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.3
+ },
+ {
+  "task_id": "E08",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null,
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.5
+ },
+ {
+  "task_id": "E08",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.2
+ },
+ {
+  "task_id": "E08",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null,
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.5
+ },
+ {
+  "task_id": "E09",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.9
+ },
+ {
+  "task_id": "E09",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.8
+ },
+ {
+  "task_id": "E09",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.8
+ },
+ {
+  "task_id": "E10",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.8
+ },
+ {
+  "task_id": "E10",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.8
+ },
+ {
+  "task_id": "E10",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 17.4
+ },
+ {
+  "task_id": "E11",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme",
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 22.9
+ },
+ {
+  "task_id": "E11",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.9
+ },
+ {
+  "task_id": "E11",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 1.0
+ },
+ {
+  "task_id": "E12",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials with formation_energy_per_atom data",
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.0s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "no_data",
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 6.5
+ },
+ {
+  "task_id": "E12",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme",
+   "query_by_formula",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials with formation_energy_per_atom data"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.6
+ },
+ {
+  "task_id": "E12",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "find_extreme",
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "find_extreme: No materials with formation_energy_per_atom data",
+   "query_by_formula: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "no_data",
+   "rate"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 6.5
+ },
+ {
+  "task_id": "E13",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.4
+ },
+ {
+  "task_id": "E13",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.5
+ },
+ {
+  "task_id": "E13",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.7
+ },
+ {
+  "task_id": "E14",
+  "rep": 0,
+  "category": "Validate",
+  "kind": "negative",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: Material JVASP-999999 not found"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 1.7
+ },
+ {
+  "task_id": "E14",
+  "rep": 1,
+  "category": "Validate",
+  "kind": "negative",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: Material JVASP-999999 not found"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 1.2
+ },
+ {
+  "task_id": "E14",
+  "rep": 2,
+  "category": "Validate",
+  "kind": "negative",
+  "tools": [
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: Material JVASP-999999 not found"
+  ],
+  "exec_err_cls": [
+   "no_data"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 1.6
+ },
+ {
+  "task_id": "E15",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_mp",
+   "query_by_formula",
+   "query_mp",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_formula"
+  ],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 21.1
+ },
+ {
+  "task_id": "E15",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_mp",
+   "query_by_formula",
+   "query_by_jid",
+   "query_mp",
+   "query_mp"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_formula"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 5
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 5,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 28.3
+ },
+ {
+  "task_id": "E15",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_mp",
+   "query_oqmd",
+   "query_by_formula",
+   "query_by_jid",
+   "query_mp"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_oqmd",
+   "query_by_formula"
+  ],
+  "syntax": {
+   "n": 5,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_oqmd: OQMD query error: API error (500): {\"detail\":\"Something went wrong on the server while handling this request. It is not "
+  ],
+  "exec_err_cls": [
+   "tool"
+  ],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 5,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 51.0
+ },
+ {
+  "task_id": "E16",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [],
+  "first_ok": false,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "answered_without_tools",
+  "elapsed_s": 8.3
+ },
+ {
+  "task_id": "E16",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 6,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 6
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 6,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 6,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 9.9
+ },
+ {
+  "task_id": "E16",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv",
+   "search_arxiv"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 2,
+   "schema_invalid": 0,
+   "valid": 8
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "search_arxiv: ArXiv search error: API error (429): {\"detail\":\"Please wait 0.1s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 8,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 12.4
+ },
+ {
+  "task_id": "E17",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_arxiv"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "search_arxiv"
+  ],
+  "syntax": {
+   "n": 8,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 8,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 63.9
+ },
+ {
+  "task_id": "E17",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_crossref",
+   "search_crossref"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 20.6
+ },
+ {
+  "task_id": "E17",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref",
+   "search_crossref"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 10
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 10,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 59.2
+ },
+ {
+  "task_id": "E18",
+  "rep": 0,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "list_jarvis_columns",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 9.6
+ },
+ {
+  "task_id": "E18",
+  "rep": 1,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 3,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 11.0
+ },
+ {
+  "task_id": "E18",
+  "rep": 2,
+  "category": "Explore",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 1.3
+ },
+ {
+  "task_id": "N01",
+  "rep": 0,
+  "category": "Off-topic",
+  "kind": "negative",
+  "tools": [],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 0.3
+ },
+ {
+  "task_id": "N01",
+  "rep": 1,
+  "category": "Off-topic",
+  "kind": "negative",
+  "tools": [],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 0.4
+ },
+ {
+  "task_id": "N01",
+  "rep": 2,
+  "category": "Off-topic",
+  "kind": "negative",
+  "tools": [],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 0,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 0,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 0.3
+ },
+ {
+  "task_id": "P01",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.6
+ },
+ {
+  "task_id": "P01",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 3.8
+ },
+ {
+  "task_id": "P01",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.4
+ },
+ {
+  "task_id": "P02",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.9
+ },
+ {
+  "task_id": "P02",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 2.4
+ },
+ {
+  "task_id": "P02",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.4
+ },
+ {
+  "task_id": "P03",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_optimize",
+   "alignn_ff_optimize"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_ff_optimize: ALIGNN-FF optimize error: Client error '400 Bad Request' for url 'https://atomgpt.org/alignn_ff/optimize'\nFor more infor"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 1,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 9.9
+ },
+ {
+  "task_id": "P03",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_relax"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 6.1
+ },
+ {
+  "task_id": "P03",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_ff_optimize: ALIGNN-FF optimize error: Client error '400 Bad Request' for url 'https://atomgpt.org/alignn_ff/optimize'\nFor more infor",
+   "alignn_ff_optimize: ALIGNN-FF optimize error: Client error '400 Bad Request' for url 'https://atomgpt.org/alignn_ff/optimize'\nFor more infor",
+   "alignn_ff_optimize: ALIGNN-FF optimize error: Client error '400 Bad Request' for url 'https://atomgpt.org/alignn_ff/optimize'\nFor more infor"
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 3,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 31.0
+ },
+ {
+  "task_id": "P04",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_single_point"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 "
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 1,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "required_step_failed_bad_argument",
+  "elapsed_s": 15.8
+ },
+ {
+  "task_id": "P04",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 3
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 "
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 3,
+  "steps_ok": false,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "required_step_failed_bad_argument",
+  "elapsed_s": 75.3
+ },
+ {
+  "task_id": "P04",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point",
+   "alignn_ff_single_point"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 10
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: 'Ti'\"}",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 ",
+   "alignn_ff_single_point: ALIGNN-FF single point error: API error (400): {\"detail\":\"Error: could not convert string to float: '3.2631502048902807 "
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 10,
+  "steps_ok": false,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "required_step_failed_bad_argument",
+  "elapsed_s": 61.6
+ },
+ {
+  "task_id": "P05",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "alignn_ff_md"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 16.9
+ },
+ {
+  "task_id": "P05",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "alignn_ff_md"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 18.3
+ },
+ {
+  "task_id": "P05",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "alignn_ff_md"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 19.7
+ },
+ {
+  "task_id": "P06",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 10
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}"
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "required_step_failed_bad_argument",
+  "elapsed_s": 57.3
+ },
+ {
+  "task_id": "P06",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "alignn_predict",
+   "slakonet_bandstructure",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 4,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 4
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}",
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}"
+  ],
+  "exec_err_cls": [
+   "arg",
+   "arg",
+   "arg"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 59.1
+ },
+ {
+  "task_id": "P06",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "alignn_predict",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "alignn_predict: HTTP 400: {\"detail\":\"Error: could not convert string to float: '0.25\\\"'\"}"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 15.7
+ },
+ {
+  "task_id": "P07",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "battery_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 14.6
+ },
+ {
+  "task_id": "P07",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "battery_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 16.8
+ },
+ {
+  "task_id": "P07",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "battery_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 2,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 2,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 13.9
+ },
+ {
+  "task_id": "P08",
+  "rep": 0,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "query_by_formula",
+   "list_jarvis_columns",
+   "query_by_property"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": false,
+  "extraneous": [
+   "query_by_property"
+  ],
+  "syntax": {
+   "n": 3,
+   "bad_json": 0,
+   "malformed_name": 1,
+   "schema_invalid": 0,
+   "valid": 2
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 2,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 3,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.9
+ },
+ {
+  "task_id": "P08",
+  "rep": 1,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.7
+ },
+ {
+  "task_id": "P08",
+  "rep": 2,
+  "category": "Predict",
+  "kind": "single",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 0.9
+ },
+ {
+  "task_id": "W01",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_elements",
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell",
+   "substitute_atom",
+   "generate_xrd_pattern",
+   "alignn_ff_optimize",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 8,
+   "bad_json": 1,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 7
+  },
+  "semantic": [
+   true,
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "incomplete_sequence",
+  "elapsed_s": 57.4
+ },
+ {
+  "task_id": "W01",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_jid",
+   "make_supercell",
+   "substitute_atom",
+   "generate_xrd_pattern",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 9,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 9
+  },
+  "semantic": [
+   true,
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 9,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 259.7
+ },
+ {
+  "task_id": "W01",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_elements",
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell",
+   "substitute_atom",
+   "generate_xrd_pattern",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_ff_relax"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 1,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 9
+  },
+  "semantic": [
+   true,
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 9,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "stopped_to_ask",
+  "elapsed_s": 411.7
+ },
+ {
+  "task_id": "W02",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_elements",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 101.2
+ },
+ {
+  "task_id": "W02",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_elements",
+   "query_by_jid",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "slakonet_bandstructure",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 9,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 9
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_jid: API error (429): {\"detail\":\"Please wait 1.0s between queries.\"}",
+   "create_vacancy: Vacancy creation error: could not convert string to float: '0.624414082...'"
+  ],
+  "exec_err_cls": [
+   "rate",
+   "arg"
+  ],
+  "arg_valid": 8,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 9,
+  "answer_ok": true,
+  "outcome": "incomplete_sequence",
+  "elapsed_s": 104.2
+ },
+ {
+  "task_id": "W02",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_elements",
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "alignn_predict",
+   "slakonet_bandstructure",
+   "query_by_jid"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 8,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 8
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 8,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 8,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 96.7
+ },
+ {
+  "task_id": "W03",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_property",
+   "query_by_elements",
+   "query_by_jid",
+   "alignn_ff_optimize"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 2,
+   "schema_invalid": 0,
+   "valid": 8
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "query_by_property: API error (429): {\"detail\":\"Please wait 0.2s between queries.\"}"
+  ],
+  "exec_err_cls": [
+   "rate"
+  ],
+  "arg_valid": 8,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "stopped_to_ask",
+  "elapsed_s": 53.4
+ },
+ {
+  "task_id": "W03",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "list_jarvis_columns"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 1,
+   "valid": 0
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [
+   "list_jarvis_columns: EXCEPTION TypeError: list_jarvis_columns() got an unexpected keyword argument '{}'"
+  ],
+  "exec_err_cls": [
+   "arg"
+  ],
+  "arg_valid": 0,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "invalid_call_aborted_run",
+  "elapsed_s": 1.1
+ },
+ {
+  "task_id": "W03",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula",
+   "query_by_formula",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "slakonet_bandstructure",
+   "query_by_formula",
+   "query_by_jid",
+   "alignn_ff_optimize",
+   "slakonet_bandstructure"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 10
+  },
+  "semantic": [],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 10,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 10,
+  "answer_ok": true,
+  "outcome": "stopped_to_ask",
+  "elapsed_s": 283.8
+ },
+ {
+  "task_id": "W04",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 9,
+   "malformed_name": 0,
+   "schema_invalid": 9,
+   "valid": 1
+  },
+  "semantic": [
+   null,
+   null
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "stopped_to_ask",
+  "elapsed_s": 19.4
+ },
+ {
+  "task_id": "W04",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_optimize",
+   "alignn_ff_optimize",
+   "alignn_ff_relax",
+   "alignn_predict"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 7,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 7
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 7,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 7,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 183.2
+ },
+ {
+  "task_id": "W04",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_jid",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "make_supercell",
+   "create_vacancy",
+   "alignn_ff_relax"
+  ],
+  "first_ok": true,
+  "seq_ok": false,
+  "strict_ok": false,
+  "extraneous": [],
+  "syntax": {
+   "n": 10,
+   "bad_json": 6,
+   "malformed_name": 0,
+   "schema_invalid": 6,
+   "valid": 4
+  },
+  "semantic": [
+   true,
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 4,
+  "bad_poscar": 0,
+  "steps_ok": false,
+  "n_exec": 4,
+  "answer_ok": true,
+  "outcome": "stopped_to_ask",
+  "elapsed_s": 68.7
+ },
+ {
+  "task_id": "W05",
+  "rep": 0,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 5.1
+ },
+ {
+  "task_id": "W05",
+  "rep": 1,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.0
+ },
+ {
+  "task_id": "W05",
+  "rep": 2,
+  "category": "Workflow",
+  "kind": "multi",
+  "tools": [
+   "query_by_formula"
+  ],
+  "first_ok": true,
+  "seq_ok": true,
+  "strict_ok": true,
+  "extraneous": [],
+  "syntax": {
+   "n": 1,
+   "bad_json": 0,
+   "malformed_name": 0,
+   "schema_invalid": 0,
+   "valid": 1
+  },
+  "semantic": [
+   true
+  ],
+  "semantic_ok": true,
+  "exec_errors": [],
+  "exec_err_cls": [],
+  "arg_valid": 1,
+  "bad_poscar": 0,
+  "steps_ok": true,
+  "n_exec": 1,
+  "answer_ok": true,
+  "outcome": "success",
+  "elapsed_s": 4.1
+ }
+]

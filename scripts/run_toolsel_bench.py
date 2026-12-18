@@ -237,8 +237,15 @@ INFRA = re.compile(
 
 
 def is_infra(rec):
+    """True when the platform, not the agent, failed the run.
+
+    Only the harness error and the tool errors are inspected. The model's
+    own answer is deliberately excluded: a model that explains an outage
+    in prose ("the server returned a 502 Bad Gateway") would otherwise
+    have its run discarded as an outage it merely described.
+    """
     blob = " ".join(
-        [str(rec.get("final") or ""), str(rec.get("harness_error") or "")]
+        [str(rec.get("harness_error") or "")]
         + [str(e.get("error") or "") for e in rec["executions"]]
     )
     return bool(INFRA.search(blob))

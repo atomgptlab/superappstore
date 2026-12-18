@@ -14,13 +14,6 @@ OUT = os.path.join(HERE, "..", "SI.tex")
 ARCHIVE_DOI = "10.6084/m9.figshare.35310280"
 # the prompt shown in Fig. 3 of the paper
 FIG3_TASK = "W03"
-# W03 re-run after the AGAPI alignn_ff_optimize client fix (agapi 806fcfb)
-RERUN_DIR = "results/w03_rerun_2026-12-16"
-RERUN_MODELS = [
-    ("gpt-oss-20b", RERUN_DIR + "/gptoss.scored.json"),
-    ("Qwen4-35B-A3B", RERUN_DIR + "/qwen4.scored.json"),
-    ("DeepSeek-V4.1-Flash", "results/deepseek/runs.scored.json"),
-]
 # column order used throughout the paper
 MODELS = [
     ("gpt-oss-20b", "results/runs.scored.json"),
@@ -32,6 +25,15 @@ MODELS = [
 ]
 # the four models run together with agapi 661a6de (Table S6)
 ORIG_MODELS = MODELS[:4]
+# the same task set re-run with every tool repair in place (agapi df03576);
+# Gemma-4-26B was not re-run, its serving engine having been retired
+FIXED_DIR = "results/rerun_df03576"
+FIXED_MODELS = [
+    ("gpt-oss-20b", FIXED_DIR + "/gptoss/runs.scored.json"),
+    ("Qwen4-35B-A3B", FIXED_DIR + "/qwen4/runs.scored.json"),
+    ("Claude Haiku 5.5", FIXED_DIR + "/haiku/runs.scored.json"),
+    ("DeepSeek-V4.1-Flash", FIXED_DIR + "/deepseek/runs.scored.json"),
+]
 CAT_ORDER = [
     "Explore",
     "Predict",
@@ -237,9 +239,9 @@ NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
 
 
 def fig3_rerun(w):
-    """Re-run of the Fig. 3 prompt after the relaxation client fix."""
+    """The Fig. 3 prompt after the tool repairs (agapi df03576)."""
     runs = []
-    for name, rel in RERUN_MODELS:
+    for name, rel in FIXED_MODELS:
         S = json.load(open(os.path.join(HERE, rel)))
         runs += [
             (name, s)
@@ -248,46 +250,55 @@ def fig3_rerun(w):
         ]
     n_ok = {
         name: sum(s["outcome"] == "success" for n, s in runs if n == name)
-        for name, _ in RERUN_MODELS
+        for name, _ in FIXED_MODELS
     }
     n_runs = {
-        name: sum(n == name for n, _ in runs) for name, _ in RERUN_MODELS
+        name: sum(n == name for n, _ in runs) for name, _ in FIXED_MODELS
     }
+    before = {}
+    for name, rel in FIXED_MODELS:
+        S = json.load(open(os.path.join(HERE, dict(MODELS)[name])))
+        before[name] = sum(
+            s["outcome"] == "success" for s in S if s["task_id"] == FIG3_TASK
+        )
     w(
-        r"The benchmark exposed a defect in the AGAPI client: "
-        r"\texttt{alignn\_ff\_optimize} sent form data to an endpoint that "
-        r"expects JSON and could not read the streamed result. After this "
-        r"was corrected (agapi commit 806fcfb), task %s was run again, three "
-        r"times each, with two of the open-weight models "
-        r"(Table~\ref{tbl:si_fig3_rerun}). All %s %s runs completed the "
-        r"workflow end to end: they selected a stable wide-gap oxide "
-        r"(MgO, Al$_2$O$_3$ or Ga$_2$O$_3$), relaxed it, and computed its "
-        r"band structure and XRD pattern. All %s %s runs ended at their "
-        r"first call, an argument error in \texttt{list\_jarvis\_columns} "
-        r"that the client raises instead of returning to the model "
-        r"(Section~5). The relaxation endpoint used by "
-        r"\texttt{alignn\_ff\_relax} still returned a server error at the "
-        r"time of the re-run; the benchmark accepts either relaxation tool. "
-        r"It was repaired before DeepSeek-V4.1-Flash was run through the "
-        r"whole benchmark with the corrected client, and all %s of its runs "
-        r"of task %s also completed the workflow."
+        r"The workflow of Fig.~\ref{fig:workflow} is task %s, and it was the "
+        r"task the tool defects hurt most: before the repairs it failed in "
+        r"all three runs of every model except DeepSeek-V4.1-Flash, which "
+        r"had already been measured with the relaxation client corrected. "
+        r"The failing step was the force-field relaxation, reached only "
+        r"after four or more correct calls. Table~\ref{tbl:si_fig3_rerun} "
+        r"lists the runs of this task in the repaired condition (agapi "
+        r"df03576). All %s %s and all %s %s runs completed the workflow end "
+        r"to end: they selected a stable wide-gap oxide (MgO, "
+        r"Al$_2$O$_3$ or Ga$_2$O$_3$), relaxed it, and computed its band "
+        r"structure and XRD pattern. %s of %s DeepSeek-V4.1-Flash runs "
+        r"completed it, the third stopping at a transient relaxation error "
+        r"inside a thirteen-call sequence. All %s gpt-oss-20b runs still "
+        r"failed, two by stopping to ask the user and one at an argument "
+        r"error in \texttt{list\_jarvis\_columns} that the client raises "
+        r"instead of returning to the model (Section~5)."
         % (
             FIG3_TASK,
             NUM[n_runs["Qwen4-35B-A3B"]],
             "Qwen4-35B-A3B",
-            NUM[n_runs["gpt-oss-20b"]],
-            "gpt-oss-20b",
+            NUM[n_runs["Claude Haiku 5.5"]],
+            "Claude Haiku 5.5",
+            NUM[n_ok["DeepSeek-V4.1-Flash"]].capitalize(),
             NUM[n_runs["DeepSeek-V4.1-Flash"]],
-            FIG3_TASK,
+            NUM[n_runs["gpt-oss-20b"]],
         )
     )
-    assert n_ok["DeepSeek-V4.1-Flash"] == n_runs["DeepSeek-V4.1-Flash"]
     assert n_ok["Qwen4-35B-A3B"] == n_runs["Qwen4-35B-A3B"]
+    assert n_ok["Claude Haiku 5.5"] == n_runs["Claude Haiku 5.5"]
     assert n_ok["gpt-oss-20b"] == 0
+    assert before["Qwen4-35B-A3B"] == 0
+    assert before["Claude Haiku 5.5"] == 0
     w(r"{\scriptsize")
     w(r"\begin{longtable}{@{}p{2.0cm} c P{10.4cm} c P{2.6cm}@{}}")
     w(
-        r"\caption{Runs of task %s after the AGAPI relaxation client fix. "
+        r"\caption{Runs of task %s after the tool repairs (agapi "
+        r"df03576). "
         r"Columns as in Table~\ref{tbl:si_fig3}.}"
         r"\label{tbl:si_fig3_rerun}\\" % FIG3_TASK
     )
@@ -308,6 +319,79 @@ def fig3_rerun(w):
             )
         )
     w(r"\end{longtable}}")
+
+
+def fixed_results(w, tasks):
+    """Per-task results after the tool repairs (agapi df03576)."""
+    S = {
+        name: json.load(open(os.path.join(HERE, rel)))
+        for name, rel in FIXED_MODELS
+    }
+    gain = []
+    for name, rel in FIXED_MODELS:
+        before = json.load(open(os.path.join(HERE, dict(MODELS)[name])))
+        b = sum(s["outcome"] == "success" for s in before)
+        a = sum(s["outcome"] == "success" for s in S[name])
+        gain.append((name, b, len(before), a, len(S[name])))
+    w(
+        r"Table~\ref{tbl:si_fixed} lists the per-task outcome of the second "
+        r"condition, in which the four client and endpoint defects of "
+        r"Section~S1 were repaired and the task set was run again "
+        r"unchanged. End-to-end success rose from "
+        + ", ".join(
+            r"%d/%d to %d/%d (%s)" % (b, nb, a, na, esc(n))
+            for n, b, nb, a, na in gain
+        )
+        + r". The three protein-folding runs fail for every model because "
+        r"the upstream service was withdrawn, and are the only backend "
+        r"failure common to all four."
+    )
+    w("")
+    w(r"{\scriptsize")
+    w(r"\begin{longtable}{@{}l " + "c c " * len(FIXED_MODELS) + "@{}}")
+    w(
+        r"\caption{Per-task results after the tool repairs (agapi df03576), "
+        r"out of 3 runs each: correct selection and end-to-end success. "
+        r"Gemma-4-26B was not re-run.}"
+        r"\label{tbl:si_fixed}\\"
+    )
+    heads(
+        w,
+        r"\hline & "
+        + " & ".join(
+            r"\multicolumn{2}{c}{%s}" % esc(n) for n, _ in FIXED_MODELS
+        )
+        + r" \\ Task & "
+        + " & ".join("Sel. & Succ." for _ in FIXED_MODELS)
+        + r" \\ \hline",
+    )
+    w(r"\hline \endfoot")
+    for t in tasks:
+        cells = []
+        for name, _ in FIXED_MODELS:
+            runs = [s for s in S[name] if s["task_id"] == t["id"]]
+            cells.append(
+                "%d & %d"
+                % (
+                    sum(s["seq_ok"] for s in runs),
+                    sum(s["outcome"] == "success" for s in runs),
+                )
+            )
+        w("%s & %s \\\\" % (esc(t["id"]), " & ".join(cells)))
+    w(r"\hline")
+    w(
+        "All & %s \\\\"
+        % " & ".join(
+            "%d & %d"
+            % (
+                sum(s["seq_ok"] for s in S[n]),
+                sum(s["outcome"] == "success" for s in S[n]),
+            )
+            for n, _ in FIXED_MODELS
+        )
+    )
+    w(r"\hline\end{longtable}}")
+    w("")
 
 
 LAYERS = [
@@ -417,8 +501,9 @@ def main():
         r"results for the five models. Section~S5 summarizes representative "
         r"applications and their roles, and Section~S6 lists the recorded "
         r"benchmark runs of the workflow shown in Fig.~\ref{fig:workflow}. "
-        r"Section~S7 summarizes the evaluation layers L1--L6 used in "
-        r"Section~\ref{sec:bench}. "
+        r"Section~S7 reports the same task set re-run after four client and "
+        r"endpoint defects were repaired, and Section~S8 summarizes the "
+        r"evaluation layers L1--L6 used in Section~\ref{sec:bench}. "
         r"Task definitions, the runner, the scoring script, this table "
         r"generator and the raw per-call logs are archived on figshare "
         r"(\href{https://doi.org/%s}{doi:%s})." % (ARCHIVE_DOI, ARCHIVE_DOI)
@@ -472,6 +557,25 @@ def main():
         r"been repaired by then, so the relaxation step that failed for "
         r"the first four models could execute in its runs. No runs were "
         r"lost to outages."
+    )
+    w("")
+    w(
+        r"\textbf{Second condition: after the tool repairs.} The whole task "
+        r"set was then run a second time with the same tasks, prompts and "
+        r"models, and with four defects repaired (agapi commit df03576): "
+        r"the \texttt{alignn\_ff\_optimize} and \texttt{alignn\_ff\_md} "
+        r"clients sent form data to endpoints that expect JSON and could "
+        r"not read their streamed replies; the server-side relaxation "
+        r"endpoint raised an error of its own; and the DiffractGPT route "
+        r"appended the chemical formula after the prompt's output marker, "
+        r"which made the adapter emit element symbols until the token "
+        r"budget ran out. The protein-folding task cannot be repaired: its "
+        r"upstream service (ESMFold) was withdrawn, and the endpoint now "
+        r"reports an error, so all three of its runs fail for every model. "
+        r"Gemma-4-26B was not re-run, its serving engine having been "
+        r"retired from the platform. Results are reported as panel~B of "
+        r"Table~\ref{tbl:toolsel} and per task in "
+        r"Table~\ref{tbl:si_fixed}. No runs were lost to outages."
     )
     w("")
     w(
@@ -672,6 +776,8 @@ def main():
     w(r"\input{SI_apps}")  # hand-written: Section S5, Table S5
     w("")
     fig3_runs(w, tasks, scored)
+    w(r"\section{Results after the tool repairs}")
+    fixed_results(w, tasks)
     eval_layers(w)
     w("}")  # end color
     open(OUT, "w").write("\n".join(L) + "\n")

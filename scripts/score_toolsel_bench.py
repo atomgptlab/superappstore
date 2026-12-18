@@ -344,7 +344,17 @@ def main():
     last = {}
     for r in allruns:
         last[(r["task_id"], r["rep"])] = r
-    runs = [r for r in last.values() if not r.get("infra_error")]
+    # The outage rule is re-evaluated here rather than read from the
+    # stored flag, so that records written under an older rule are
+    # counted the way the current one counts them.
+    try:
+        from run_toolsel_bench import is_infra
+    except Exception:  # agapi unavailable; fall back to the stored flag
+
+        def is_infra(rec):
+            return bool(rec.get("infra_error"))
+
+    runs = [r for r in last.values() if not is_infra(r)]
     n_infra = len(last) - len(runs)
     S = [score_run(tasks[r["task_id"]], r) for r in runs]
     S.sort(key=lambda s: (s["task_id"], s["rep"]))
