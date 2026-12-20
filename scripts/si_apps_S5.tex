@@ -1,0 +1,35 @@
+% Hand-written Section S5. Inlined into SI.tex by scripts/make_si.py;
+% it is not \input by LaTeX. Edit this file, then re-run make_si.py.
+\section{Representative applications and their roles}\label{sec:si_apps}
+Table~\ref{tbl:si_apps} singles out the applications that carry the
+workflow of Fig.~\ref{fig:workflow} and most of the benchmark tasks, with
+their scientific purpose, inputs and outputs, underlying method, the AGAPI
+client tools that reach the same backend capability, and their role in an
+agentic workflow. The last row is the AGAPI orchestration layer, which is
+not an application: it performs no scientific computation itself, but
+chooses which application to call next and passes outputs between them.
+Recorded demonstrations of these applications and of agentic workflows on
+the platform are collected in the public ``100 apps for 100 days'' video playlist\cite{choudhary2026playlist}.
+
+{\scriptsize
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{@{}P{2.1cm} P{2.6cm} P{3.3cm} P{2.6cm} P{2.7cm} P{3.0cm}@{}}
+\caption{Representative applications (names and stages as in
+Table~\ref{tbl:apps}) and the AGAPI orchestration layer. ``Fig.~3 step''
+refers to the workflow of Fig.~\ref{fig:workflow}; task identifiers refer to
+Table~\ref{tbl:si_tasks}.}\label{tbl:si_apps}\\
+\hline Application (stage) & Scientific purpose & Inputs $\rightarrow$ outputs & Method & AGAPI client tools & Role in agentic workflows \\ \hline \endfirsthead
+\hline Application (stage) & Scientific purpose & Inputs $\rightarrow$ outputs & Method & AGAPI client tools & Role in agentic workflows \\ \hline \endhead
+\hline \endfoot
+JARVIS\_DFT+COD (Explore) & Retrieve computed properties and structures of known materials & Formula, elements, JARVIS ID or property range $\rightarrow$ records (formation energy, band gaps, moduli, \ldots) and POSCAR & JARVIS-DFT database (OptB88vdW and TBmBJ DFT) & \texttt{query\_by\_formula}, \texttt{query\_by\_elements}, \texttt{query\_by\_property}, \texttt{query\_by\_jid}, \texttt{find\_extreme} & Fig.~3 step 1: find stable wide-gap candidates; supplies starting structures for most workflows \\
+Structure Visualizer (Build) & Edit a structure: supercells, vacancies, substitutions & POSCAR and operation parameters $\rightarrow$ modified POSCAR & \texttt{jarvis-tools} structure operations & \texttt{make\_supercell}, \texttt{create\_vacancy}, \texttt{substitute\_atom} & Supercell, defect and doping tasks (B01, B02, B04, W01, W02, W04) \\
+Heterostructure Builder (Build) & Build an interface between two materials & Two structures or JARVIS IDs, Miller indices $\rightarrow$ interface POSCAR & Lattice matching (InterMat) & \texttt{generate\_interface} & Interface construction (B03) \\
+ALIGNN Predictor \& FF Dynamics (Predict) & Fast property prediction & POSCAR $\rightarrow$ formation energy, band gaps, elastic moduli and other properties & ALIGNN graph neural networks & \texttt{alignn\_predict} & Fig.~3 step 2: screen candidates \\
+ALIGNN Predictor \& FF Dynamics (Predict) & Geometry optimization and molecular dynamics & POSCAR $\rightarrow$ relaxed POSCAR, energy, forces; MD trajectory & ALIGNN-FF universal machine-learned force field & \texttt{alignn\_ff\_relax}, \texttt{alignn\_ff\_optimize}, \texttt{alignn\_ff\_single\_point}, \texttt{alignn\_ff\_md} & Fig.~3 step 3: relax the chosen structure \\
+SlaKoNet Bands (Predict) & Electronic structure & POSCAR $\rightarrow$ band structure, band gap, VBM/CBM, density of states & Universal Slater-Koster tight binding (SlaKoNet) & \texttt{slakonet\_bandstructure} & Fig.~3 step 4: check the band structure \\
+XRD Analyzer (Characterize) & Connect structures to diffraction measurements & POSCAR $\rightarrow$ powder pattern ($2\theta$, intensities); or formula and measured pattern $\rightarrow$ structure or database matches & Kinematic diffraction; DiffractGPT generative model; pattern matching against JARVIS-DFT & \texttt{generate\_xrd\_pattern}, \texttt{diffractgpt\_predict}, \texttt{xrd\_match}, \texttt{pxrd\_match}, \texttt{xrd\_analyze} & Fig.~3 step 5: simulate the XRD pattern; characterization tasks (C01, C03-C05) \\
+Protein Fold (Predict) & Protein structure prediction & Amino-acid sequence $\rightarrow$ PDB structure & ESMFold & \texttt{protein\_fold} & Example outside materials (A01) \\
+Reference Checker (Validate) & Verify cited literature & References or text $\rightarrow$ verified or flagged citations & Cross-check against Semantic Scholar records & - (MCP Validate tool only) & Fig.~3 step 6: check cited values \\
+\hline
+AGAPI (orchestration layer, not an application) & Turn a natural-language request into a sequence of tool calls & Prompt $\rightarrow$ tool calls, tool outputs and a final report & One LLM tool-calling loop ($\le$15 iterations) over 29 tool schemas; MCP server with six category tools & All of the above & Chooses the next step from intermediate results and passes outputs (e.g.\ a POSCAR) between applications \\
+\end{longtable}}
